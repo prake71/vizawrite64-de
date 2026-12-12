@@ -1,0 +1,102 @@
+\chapter*{Anhang}
+\addcontentsline{toc}{chapter}{Anhang}
+\section*{A1. Mitgelieferte Dokumente (Diskette, nicht Modul)}
+\addcontentsline{toc}{section}{A1. Mitgelieferte Dokumente}
+\originalseite{84–85}
+Folgende Dokumente werden mitgeliefert: Hilfedokument, Beispieldokument, Serienbriefe und Serienetiketten.
+
+Das Hilfedokument besteht aus einer Seite mit allen Befehlen, Formatierungszeichen und weiteren nützlichen Informationen. Während der Bearbeitung eines Dokuments können Sie es mit dem normalen Zusammenführungsbefehl auf die Notizseite übernehmen. Anschließend können Sie diese Hilfeseite jederzeit mit dem Befehl zum Aufrufen einer Seite erreichen.
+
+Das Beispieldokument enthält fast alle Formatierungen, die Sie in einem Dokument benötigen. Wenn Sie sich über die Verwendung eines Formatierungszeichens unsicher sind, können Sie dort nachsehen. Probieren Sie die Befehle in diesem Dokument aus, mit Ausnahme des Speicherbefehls.
+
+Das Serienbriefdokument zeigt, wie ein Standardbrief mit Serienbriefzeichen erstellt wird, sodass er mit verschiedenen Namen und Adressen von der Notizseite gedruckt werden kann. Probieren Sie den Druckbefehl aus, stellen Sie den Druckertyp ein und drücken Sie F1.
+
+Das Serienetikettendokument zeigt, wie Etiketten mit Namen und Adressen von der Notizseite gedruckt werden. Die erste Seite enthält lediglich vier Serienbriefzeichen, eines für jede Namens- und Adresszeile.
+
+Es wird empfohlen, jedes Dokument von der Systemdiskette zu bearbeiten und auf einer anderen Diskette zu speichern. Bewahren Sie die Systemdiskette an einem trockenen, vor Magnetfeldern geschützten Ort auf.
+
+Das letzte Dokument heißt \befehl{enhancements}. Es enthält Einzelheiten zu Änderungen seit der Erstellung dieses Handbuchs. Drucken Sie es aus und bewahren Sie es zusammen mit Ihrem VIZAWRITE-Handbuch auf. Die übrigen Dateien, etwa \befehl{vws} und \befehl{vwr}, sind Bestandteile von VIZAWRITE und müssen nicht weiter beachtet werden.
+\section*{A2. Zusätzliche Kopie der VIZAWRITE-Diskette (nicht Modul)}
+\addcontentsline{toc}{section}{A2. Zusätzliche Diskettenkopie}
+\originalseite{85–86}
+Anwender können eine zusätzliche Kopie von VIZAWRITE für 150 Kronen einschließlich Mehrwertsteuer oder 9 britische Pfund erwerben. Geben Sie Namen, Adresse und Diskettennummer an und senden Sie diese an:
+
+Ansar Software\\ Rørsøvej 7\\ 2920 Charlottenlund
+
+Oder direkt an VIZA SOFTWARE in England:
+
+Chatham House\\ 14 New Road\\ Chatham ME4 4QR, Kent\\ England
+
+\begin{hinweis}Historische Preise und Anschriften aus dem Original; keine Aussage über heutige Verfügbarkeit.\end{hinweis}
+\section*{A3. Centronics-Drucker aus BASIC betreiben}
+\addcontentsline{toc}{section}{A3. Centronics-Drucker aus BASIC}
+\originalseite{86}
+Wenn Sie einen Drucker mit parallelem Centronics-Protokoll besitzen, können Sie ihn auch außerhalb von VIZAWRITE verwenden. Laden und starten Sie dazu das mitgelieferte Programm \befehl{C64-Parallel PRG}. Anschließend kann der Commodore 64 mit dem Drucker verwendet werden. RUN/STOP und RESTORE löschen das Programm.
+
+Normale BASIC-Programme können wie im BASIC-Programmierhandbuch beschrieben geschrieben werden, wobei der Drucker als Gerät Nummer 4 angesprochen wird.
+\section*{A4. VIZAWRITE-64-Dokumentdateiformat}
+\addcontentsline{toc}{section}{A4. Dokumentdateiformat}
+\originalseite{86–89}
+Diese Informationen richten sich an Anwender, die VIZAWRITE-Dokumentdateien aus BASIC- oder Maschinenspracheprogrammen lesen oder schreiben möchten. Kenntnisse der Commodore-Systeme und ihrer Programmierung werden vorausgesetzt.
+
+Eine Dokumentdatei wird auf Diskette als Programmdatei (PRG) gespeichert. Die ersten 200 Bytes (Zeichen) enthalten den Dokumentheader. Dieser ist wie folgt aufgebaut:
+
+\begin{tabular}{@{}llp{.49\linewidth}@{}}
+\textbf{Byte} & \textbf{Name} & \textbf{Beschreibung}\\\hline
+0–3 & OURID & Kennung eines VIZAWRITE-Dokuments, normalerweise \texttt{\$56,\$FF,\$56,\$57}.\\
+4–5 & BYTES & Gesamtzahl der Zeichen ohne Header-Steuerinformationen, Lo/Hi-Format.\\
+6–7 & PAGES & Gesamtzahl der Seiten einschließlich Kopf-, Fuß- und Notizseite.\\
+8–14 & RESERVED & Reserviert.\\
+15–31 & NAME & Vollständiger Dokumentname in CBM-ASCII, abgeschlossen durch \texttt{\$60}.\\
+32–33 & PRINTER & Druckermodell gemäß Druckoption.\\
+34 & BAUD RATE & In der C64-Version unbenutzt.\\
+35 & FORM FEED & Seitenvorschub möglich.\\
+\end{tabular}
+
+\begin{tabular}{@{}llp{.49\linewidth}@{}}
+\textbf{Byte} & \textbf{Name} & \textbf{Beschreibung}\\\hline
+36 & AUTO L/FEED & Automatischer Zeilenvorschub.\\
+37–38 & FORM LENGTH & Papierlänge in Zeilen.\\
+39 & SINGLE & Einzelblatt oder Endlospapier.\\
+40–41 & OFFSET & Druckerspaltenversatz.\\
+42 & HEADER & Kennzeichen zur Unterdrückung der Kopfzeile.\\
+43 & RESERVED & Reserviert.\\
+44–45 & PITCH & Zeichendichte des Druckers.\\
+46–47 & LINES/INCH & Zeilen pro Zoll.\\
+48 & JUSTIFICATION & Kennzeichen für Blocksatz.\\
+49 & GLOBAL/FILL & Kennzeichen für globalen Druck oder Serienbrief.\\
+50–56 & GLOBAL NAME & Name des nächsten Dokuments in der globalen Kette.\\
+67 & TEXT COLOUR & Textfarbe, voreingestellt oder vom Anwender gewählt.\\
+68 & BORDER & Rahmenfarbe, wie oben.\\
+69 & BACKGROUND & Hintergrundfarbe, wie oben.\\
+70–199 & RESERVED & Für spätere Verwendung reserviert.\\
+\end{tabular}
+
+\begin{hinweis}Das Original nennt für GLOBAL NAME ausdrücklich 50–56; die Bytes 57–66 sind dort nicht erklärt. Vermutlich ist 50–66 gemeint (17 Bytes einschließlich eines möglichen Abschlussbytes, analog zu NAME). Commodore-DOS erlaubt 16 Zeichen pro Dateiname. Diese Vermutung ist anhand einer echten Dokumentdatei zu prüfen. Bei NAME steht im Original zusätzlich ein offenbar versehentlich wiederholter Satz über das Druckermodell.\end{hinweis}
+
+Alle Zwei-Byte-Felder werden als hexadezimale Zahlen im üblichen Lo/Hi-Format gespeichert. Dateinamen liegen in CBM-ASCII vor, numerische Werte in direkter hexadezimaler Lo/Hi-Darstellung und die übrigen Felder in Bildschirm-ASCII (Screen Codes).
+
+Zur Verarbeitung eines VIZAWRITE-Dokuments in BASIC sollte der Befehl \befehl{GET\#} verwendet werden.
+
+Der Rest des Dokuments besteht aus einem fortlaufenden Strom von Textzeichen und Formatierungszeichen ohne weitere Formatierung. Alle Textzeichen liegen in Bildschirm-ASCII vor. Die gesamte Datei wird durch den Dezimalwert 255 abgeschlossen.
+
+Die Formatierungszeichen besitzen folgende Dezimal- und Hexadezimalwerte:
+
+\begin{tabular}{@{}llrr@{}}
+\textbf{Symbol} & \textbf{Bedeutung} & \textbf{Dezimal} & \textbf{Hex}\\\hline
+TAB & Tabulator & 219 & \texttt{\$DB}\\
+RETURN & Zeilenende & 220 & \texttt{\$DC}\\
+NUMERIC TAB & Zahlentabulator & 221 & \texttt{\$DD}\\
+CENTRE & Zentrieren & 223 & \texttt{\$DF}\\
+FORMAT LINE & Formatierungszeile & 230 & \texttt{\$E6}\\
+MERGE & Serienbriefzeichen & 233 & \texttt{\$E9}\\
+DON'T MERGE & Nicht zusammenführen & 234 & \texttt{\$EA}\\
+INDENT & Einrücken & 235 & \texttt{\$EB}\\
+SUBSCRIPT & Tiefstellen & 236 & \texttt{\$EC}\\
+EMBOLDEN & Fettdruck & 237 & \texttt{\$ED}\\
+UNDERLINE & Unterstreichen & 238 & \texttt{\$EE}\\
+SUPERSCRIPT & Hochstellen & 239 & \texttt{\$EF}\\
+PAGE BREAK & Seitenumbruch & 241 & \texttt{\$F1}\\
+\end{tabular}
+
+Das Original garantiert die Kompatibilität des Dokumentdateiformats mit allen auf Commodore-Computern implementierten VIZAWRITE-Versionen. Fremdsprachige Versionen enthalten zusätzliche Codes für Buchstaben mit Akzenten. Diese Codes sind laut Original auf Anfrage erhältlich.

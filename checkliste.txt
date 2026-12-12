@@ -1,0 +1,24 @@
+Praxistests Kapitel 6
+[ ] Einfaches und mehrfaches Einrücken
+[ ] Normale Tabulatoren
+[ ] Dezimaltabulatoren
+[ ] Zentrierter Text
+[ ] Unterstreichen
+[ ] Hoch- und Tiefstellung
+[ ] Fettdruck
+[ ] Automatische Seitennummerierung
+[ ] ASCII-Druckercodes (Epson)
+[ ] Serienbriefzeichen
+
+
+Testprotokoll Kap. 8 und 9
+[ ] Druckmenü mit CBM, p aufrufen
+[ ] Druckoptionen speichern und erneut laden
+[ ] Serienbriefvorlage erstellen
+[ ] Drei Kundendatensätze auf der Work Page anlegen
+[ ] Serienbrief mit allen drei Datensätzen ausgeben
+[ ] Einzelnen Kunden überspringen
+[ ] Start Page und End Page ausprobieren
+[ ] Externes VIZAWRITE-Dokument als Datenquelle verwenden
+[ ] SEQ-Datei aus BASIC als Datenquelle verwenden
+[ ] Druck unterbrechen und fortsetzen

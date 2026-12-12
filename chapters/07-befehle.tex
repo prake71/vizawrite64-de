@@ -1,0 +1,315 @@
+\chapter{Textverarbeitungsbefehle}
+\originalseite{42–44}
+
+Befehle dienen zur Durchführung größerer Operationen, etwa zum Verschieben eines Textblocks oder zum Einfügen eines anderen Dokuments in das aktuelle Dokument. Dieser Abschnitt stellt die zahlreichen verfügbaren Befehle vor. Es ist wichtig, dass Sie einen Befehl verstehen, bevor Sie ihn verwenden.
+
+Leiten Sie einen Befehl durch Drücken der Commodore-Taste (CBM) ein. Auf dem Bildschirm erscheint die Frage \befehl{Which Command}. Drücken Sie anschließend die entsprechende Taste. Bei den meisten Befehlen erscheinen weitere Abfragen, die nachfolgend erläutert werden. Groß- und Kleinbuchstaben sind zu unterscheiden.
+
+\begin{center}
+\begin{tabular}{@{}lp{.78\linewidth}@{}}
+\textbf{Taste nach CBM}&\textbf{Funktion}\\\hline
+\befehl{c}&Text innerhalb des Dokuments kopieren\\
+\befehl{d}&Diskettenbefehl senden\\
+\befehl{f}&Bestimmten Ausdruck suchen\\
+\befehl{F}&Ausdruck suchen (Zeichenkombinationen)\\
+\befehl{g}&Zu einer bestimmten Seite gehen\\
+\befehl{m}&Text innerhalb des Dokuments verschieben\\
+\befehl{M}&Dokument oder andere Textdateien einfügen\\
+\befehl{n}&Dokument benennen\\
+\befehl{p}&Dokument drucken\\
+\befehl{q}&Dokument verlassen und zum Aktivitätsmenü zurückkehren\\
+\befehl{r}&Ausdruck durch einen anderen ersetzen\\
+\befehl{R}&Ausdruck global durch einen anderen ersetzen\\
+\befehl{s}&Dokument speichern\\
+\befehl{t}&Farben ändern\\
+\befehl{v}&Dokument mit dem Wörterbuch von VIZASPELL prüfen\\
+\befehl{w}&Dokumentbreite an Bildschirmbreite anpassen\\
+\befehl{x}&Auf Kassette oder Diskette umschalten\\
+\befehl{\$}&Diskettenverzeichnis anzeigen\\
+\befehl{DEL}&Text aus dem Dokument löschen\\
+\befehl{INST}&Text in das Dokument einfügen\\
+\befehl{RUN}&Weitere VIZAWRITE-Softwareprodukte abrufen\\
+Leertaste&Verbleibenden Dokumentenspeicher anzeigen\\
+\end{tabular}
+\end{center}
+
+\subsection*{Übersicht der Funktionstasten}
+Neben den mit CBM eingeleiteten Befehlen stehen folgende Funktionstasten zur Verfügung:
+
+\begin{center}
+\begin{tabular}{@{}lp{.78\linewidth}@{}}
+\befehl{F1}&Eine Seite vorwärts\\
+\befehl{F2}&Eine Seite zurück\\
+\befehl{F3}&Nächster Bildschirm\\
+\befehl{F4}&Vorheriger Bildschirm\\
+\befehl{F5}&Cursor zur nächsten Tabulatorposition bewegen\\
+\befehl{F6}&Cursor zum gegenüberliegenden Zeilenende bewegen\\
+\befehl{F7}&Text einfügen; erneut drücken, um das Einfügen zu beenden\\
+\befehl{F8}&Text markieren und löschen\\
+\end{tabular}
+\end{center}
+F7 und F8 entsprechen den Befehlen CBM INST und CBM DEL. F7 kann zusätzlich zum Beenden des Einfügens verwendet werden.
+
+\section{Text innerhalb eines Dokuments kopieren}
+\originalseite{45}
+\textbf{Zweck:} Einen Textabschnitt markieren und an eine andere Stelle desselben Dokuments kopieren, sodass der Text an beiden Stellen vorhanden ist.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{c}
+
+\textbf{Ablauf:} Setzen Sie den Cursor an den Anfang des zu kopierenden Textes. Drücken Sie CBM und anschließend c. Markieren Sie den Text, indem Sie den Cursor darüber bewegen, und drücken Sie RETURN. Bewegen Sie den Cursor zur Zielposition und drücken Sie erneut RETURN.
+
+\textbf{Anmerkungen:} Markieren Sie mit den CRSR-Tasten. CLR markiert den Rest einer Seite. F1 markiert weitere Seiten, F3 einen Bildschirm. Um die Markierung zurückzunehmen, bewegen Sie den Cursor mit CRSR oder HOME zurück. F2 nimmt die Markierung einer Seite zurück, F4 die eines ganzen Bildschirms.
+
+\section{Diskettenbefehle}
+\originalseite{45–47}
+\textbf{Zweck:} Zugriff auf die Befehle des CBM-Diskettenbetriebssystems (DOS), die im Laufwerkshandbuch beschrieben sind. VIZAWRITE-Dokumente werden mit einem besonderen Befehlsformat von Diskette gelöscht.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{d}
+
+\textbf{Ablauf:} Drücken Sie CBM und d, geben Sie den Befehl ein und drücken Sie RETURN. Nach der Ausführung erscheint die Meldung des Fehlerkanals (Error Channel). Diese Meldungen sind im CBM-Laufwerkshandbuch erläutert. Mit STOP kehren Sie zur Textverarbeitung zurück.
+
+\textbf{Anmerkungen:} Die Funktionen sind im CBM-Laufwerkshandbuch beschrieben. VIZAWRITE-Dokumente werden als besondere Programmdateien (PRG) gespeichert und sollten außer mit den Befehlen zum Löschen und Validieren (VALIDATE) nicht mit DOS-Befehlen bearbeitet werden. Zum Umbenennen oder Kopieren unter einem anderen Namen verwenden Sie den VIZAWRITE-Befehl CBM n.
+
+\subsection*{Ein VIZAWRITE-Dokument von Diskette löschen}
+Geben Sie \befehl{s:name} ein, wobei name der Dokumentname ist, und drücken Sie RETURN.
+
+\subsection*{Eine neue Diskette vorbereiten}
+Vor der Verwendung muss eine neue Diskette formatiert werden. Verwenden Sie den NEW-Befehl im Format \befehl{n:name,id}, wobei name der Diskettenname und id eine beliebige zweistellige Zeichenkennung für den internen Gebrauch des Laufwerks ist.
+
+Bei den Laufwerken CBM 3040 und 4040 müssen alle Disketten eindeutige Kennungen besitzen; beim CBM 1540 ist dies laut Original nicht erforderlich.
+\begin{hinweis}
+Vergewissern Sie sich, dass die Diskette keine Daten enthält, die Sie behalten möchten. Der Formatierbefehl löscht sämtliche Informationen auf der Diskette.
+\end{hinweis}
+Beispiele:
+\begin{verbatim}
+s:eksempler
+n:mit brev diskette,hi
+\end{verbatim}
+Der erste Befehl löscht das Dokument eksempler, der zweite formatiert eine neue Diskette.
+
+\section{Eine Zeichenfolge suchen}
+\originalseite{47–48}
+\textbf{Zweck:} Das Dokument ab der aktuellen Cursorposition nach einer bestimmten Zeichenfolge durchsuchen, entweder exakt oder nach Zeichenkombinationen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{f} oder \taste{F}
+
+\textbf{Ablauf:} Drücken Sie CBM und anschließend f für die Zeichensuche oder F für die Suche nach Zeichenkombinationen. Geben Sie die Zeichenfolge ein und drücken Sie RETURN.
+
+\textbf{Anmerkungen:} Die Suche beginnt an der aktuellen Cursorposition und hält an jeder Fundstelle an. STOP beendet den Befehl, RETURN setzt die Suche fort. Die eingegebene Zeichenfolge wird gespeichert und kann beim nächsten Suchbefehl wiederverwendet oder überschrieben werden.
+
+\section{Zu einer Seite gehen}
+\originalseite{48}
+\textbf{Zweck:} Den Cursor an den Anfang der gewünschten Seite setzen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{g}
+
+\textbf{Ablauf:} Rufen Sie den Befehl auf, geben Sie die Seitennummer ein und drücken Sie RETURN.
+
+\textbf{Anmerkungen:} Geben Sie anstelle der Seitennummer w für die Notizseite (Work Page), h für die Kopfzeilenseite (Header Page) oder f für die Fußzeilenseite (Footer Page) ein.
+
+\section{Text innerhalb eines Dokuments verschieben}
+\originalseite{48–49}
+\textbf{Zweck:} Einen zusammenhängenden Textabschnitt markieren und an eine andere Stelle desselben Dokuments verschieben.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{m}
+
+\textbf{Ablauf:} Setzen Sie den Cursor an den Anfang des zu verschiebenden Textes. Drücken Sie CBM und m. Markieren Sie den Text mit dem Cursor und drücken Sie RETURN. Bewegen Sie den Cursor zur Zielposition und drücken Sie erneut RETURN.
+
+\textbf{Anmerkungen:} Der markierte Text wird an die neue Stelle verschoben. Verwenden Sie CRSR zum Markieren, CLR für den Rest der Seite, F1 für weitere Seiten und F3 für einen Bildschirm. Mit CRSR oder HOME nehmen Sie die Markierung zurück, mit F2 die einer Seite und mit F4 die eines ganzen Bildschirms. Wird der Cursor hinter die ursprüngliche Startposition zurückbewegt, wird der Befehl abgebrochen.
+
+\section{Dokumente von Diskette oder Kassette einfügen}
+\originalseite{49–51}
+\textbf{Zweck:} Ein externes Dokument von Diskette oder Kassette in den Speicher des aktuellen Dokuments einfügen. Einzelne Seiten oder Seitenbereiche können eingefügt werden. Auch Dateien anderer Textverarbeitungen lassen sich übernehmen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{M}
+
+\textbf{Ablauf:} Setzen Sie den Cursor an die Einfügeposition. Drücken Sie CBM und anschließend das große M. Geben Sie den Namen des Quelldokuments ein und drücken Sie RETURN. Geben Sie die erste und anschließend die letzte einzufügende Seitennummer ein; bestätigen Sie jeweils mit RETURN. Der externe Text ist nun eingefügt.
+
+\textbf{Anmerkungen:} Fast alle Dateien können in ein Dokument eingefügt werden. Neben VIZAWRITE werden folgende Formate unterstützt:
+\begin{description}
+\item[WORDPRO und SUPERSCRIPT:] Lassen Sie die Abfrage des Seitenbereichs unbeantwortet und drücken Sie RETURN.
+\item[MICROSCRIPT:] Antworten Sie auf die erste Abfrage mit m und RETURN.
+\item[WORDCRAFT:] Antworten Sie auf die erste Seitenabfrage mit c und RETURN. WORDCRAFT-Steuerzeichen werden entfernt. Geben Sie den vollständigen WORDCRAFT-Dateinamen und die Inhaltsnummer ein.
+\item[Sequentielle Dateien:] Antworten Sie auf die erste Abfrage mit s und RETURN. Auch Easy Script-Dateien lassen sich so übernehmen.
+\end{description}
+Wenn sequentielle Dateien mit einem Ausrufezeichen beginnen, werden alle Carriage Returns (dezimal 13) in numerische Tabulator-Formatierungszeichen umgewandelt. Dies ist bei sequentiellen Dateien mit Zahlen nützlich. BUSICALC-Dateinamen, die mit einem Rautenzeichen beginnen, können eingefügt werden. Antworten Sie mit \befehl{0:}, gefolgt vom Dateinamen. Carriage Returns werden in numerische Tabulatorzeichen umgewandelt.
+
+\subsection*{Diskettenverzeichnisse einfügen}
+Ein Diskettenverzeichnis lässt sich durch Angabe von \befehl{\$*} als Dateiname in das Dokument einfügen und bei Bedarf drucken. Sie können auch eine Auswahl einfügen: \befehl{\$0:let*} findet alle Dateien auf Laufwerk 0, deren Namen mit let beginnen. Eine vollständige Erläuterung der Mustersuche (Pattern Matching) finden Sie im CBM-Laufwerkshandbuch.
+
+\section{Das Dokument im Speicher umbenennen}
+\originalseite{51}
+\textbf{Zweck:} Den Namen des aktuellen Dokuments im Speicher ändern, wenn das alte Dokument auf Diskette erhalten bleiben oder eine zusätzliche Kopie unter anderem Namen entstehen soll.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{n}
+
+\textbf{Ablauf:} Drücken Sie CBM und n, geben Sie den neuen Dokumentnamen ein und drücken Sie RETURN.
+
+\textbf{Anmerkungen:} Der Name des vorhandenen Dokuments auf Diskette wird nicht geändert. Beim Speichern auf Diskette oder Kassette wird das Dokument unter seinem neuen Namen abgelegt; das alte Dokument bleibt unverändert.
+
+\section{Drucken}
+\originalseite{52}
+\textbf{Zweck:} Alle Seiten oder einen Seitenbereich des aktuellen Dokuments drucken, mehrere Dokumente global drucken oder Text von der Notizseite in das Hauptdokument übernehmen und drucken, bis alle oder eine Auswahl der zusammengeführten Texte verarbeitet sind.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{p}
+
+\textbf{Ablauf:} Drücken Sie CBM und p. Die Druckoptionen werden angezeigt. Bewegen Sie den Cursor mit CRSR aufwärts oder abwärts über die Optionen und ändern Sie diese bei Bedarf. STOP führt zur Dokumentbearbeitung zurück, F1 startet den Druck.
+
+Während des Druckens unterbricht STOP den Druckvorgang. Mit der Leertaste setzen Sie ihn fort, mit HOME drucken Sie die aktuelle Seite erneut und mit F1 beenden Sie den Druckvorgang.
+
+\textbf{Anmerkungen:} Alle Druckoptionen außer dem Seitenbereich werden beim Speichern im Dokument abgelegt. Beim erneuten Laden müssen sie daher nicht nochmals eingestellt werden. Siehe Kapitel 8.
+
+\section{Ein Dokument verlassen}
+\originalseite{53}
+\textbf{Zweck:} Nach Abschluss der Bearbeitung zum Aktivitätsmenü zurückkehren.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{q}
+
+\textbf{Ablauf:} Speichern Sie zunächst das aktuelle Dokument auf Diskette oder Kassette, falls Sie Änderungen vorgenommen haben. Drücken Sie CBM und q. Eine Meldung erscheint. Bestätigen Sie mit RETURN oder drücken Sie STOP, um die Bearbeitung fortzusetzen.
+
+\textbf{Anmerkungen:} Wurde das Dokument geändert und nicht gespeichert, erscheint eine Warnung.
+
+\section{Text ersetzen}
+\originalseite{53–54}
+\textbf{Zweck:} Einen Ausdruck im Dokument markieren und einmal oder mehrfach durch einen anderen ersetzen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{r} oder \taste{R}
+
+\textbf{Ablauf:} Setzen Sie den Cursor an den Anfang des zu ersetzenden Textes (mit den Cursortasten oder dem Suchbefehl). Drücken Sie CBM und r, um den markierten Ausdruck zu ersetzen, oder R, um ihn global an seinen Fundstellen im Dokument zu ersetzen. Markieren Sie den Text und drücken Sie RETURN. Geben Sie den neuen Text ein oder lassen Sie die Eingabe leer und drücken Sie RETURN.
+
+Bei globalem Ersetzen drücken Sie RETURN, um die nächste Fundstelle zu suchen. SHIFT und RETURN gleichzeitig ersetzen alle weiteren Vorkommen des markierten Ausdrucks.
+
+\textbf{Anmerkungen:} STOP beendet den Vorgang jederzeit. Es können höchstens 28 Zeichen ersetzt und höchstens 25 Zeichen eingefügt werden. Das globale Ersetzen erfolgt je nach vorherigem Suchbefehl für den exakten Ausdruck oder für Zeichenkombinationen. Bleibt die Abfrage \befehl{Replace with} leer, wird der markierte Ausdruck gelöscht.
+
+Formatierungszeichen können wie gewohnt mit CTRL und anschließend dem entsprechenden Zeichen eingegeben werden. Ein RETURN-Zeichen wird mit CTRL-RETURN eingegeben.
+
+\section{Dokument auf Diskette oder Kassette speichern}
+\originalseite{55}
+\textbf{Zweck:} Das Dokument im Speicher dauerhaft sichern und das alte Dokument ersetzen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{s}
+
+\textbf{Ablauf:} Drücken Sie CBM und s und bestätigen Sie mit RETURN. STOP bricht den Befehl ab.
+
+\textbf{Anmerkungen:} Das vorhandene Dokument auf Diskette wird durch die bearbeitete Fassung ersetzt. Möchten Sie die alte Version behalten, ändern Sie während der Bearbeitung den Namen mit CBM n und speichern Sie unter dem neuen Namen. Dadurch bleibt auch das alte Dokument erhalten. Für Kassettenbenutzer gilt dies nicht, da das Kassettensystem anders arbeitet.
+
+\section{Farben ändern}
+\originalseite{55–56}
+\textbf{Zweck:} Rahmen-, Hintergrund- oder Textfarbe ändern.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{t}
+
+\textbf{Ablauf:} Drücken Sie CBM und t. F1 ändert die Textfarbe, F3 die Hintergrundfarbe, F5 die Rahmenfarbe und F7 stellt die ursprüngliche Farbkombination wieder her. STOP beendet den Befehl.
+
+\textbf{Anmerkungen:} Durch wiederholtes Drücken der Funktionstasten können Sie alle Farben durchlaufen. Manche Kombinationen erschweren das Lesen. Da Textmarkierungen bei Lösch-, Kopier- und ähnlichen Befehlen weiß dargestellt werden, sollten Sie Weiß weder als Text- noch als Hintergrundfarbe wählen.
+
+Die Bildschirmfarben werden beim Speichern mit dem Dokument auf Diskette oder Kassette abgelegt und beim Laden wiederhergestellt. So können Sie Dokumente farblich kennzeichnen.
+
+\section{Seitenbreite ändern}
+\originalseite{56–57}
+\textbf{Zweck:} Die aktuelle Breite auf die Bildschirmbreite von 40 Spalten reduzieren.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{w}
+
+\textbf{Ablauf:} Drücken Sie CBM und w.
+
+\textbf{Anmerkungen:} Der rechte Rand der Formatierungszeile wird vorübergehend geändert, sodass der gesamte Text in der Bildschirmbreite angezeigt werden kann. Die Formatierungszeilen werden nicht dauerhaft verändert. Bei aktivem Befehl ist das w in VIZAWRITE am oberen Bildschirmrand unterstrichen. Durch erneuten Aufruf wird die ursprüngliche Formatierung wiederhergestellt.
+\begin{hinweis}
+Stellen Sie vor dem Drucken die ursprüngliche Formatierung wieder her, beispielsweise auf 80 oder mehr Spalten.
+\end{hinweis}
+
+\section{Diskettenverzeichnis anzeigen}
+\originalseite{57–58}
+\textbf{Zweck:} Bildschirmweise alle Dateinamen, Dateitypen und belegten Blöcke der aktuellen Diskette anzeigen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{\$}
+
+\textbf{Ablauf:} Drücken Sie CBM und das Dollarzeichen. Mit der Leertaste blättern Sie durch das Verzeichnis, mit STOP beenden Sie die Anzeige jederzeit.
+
+\textbf{Anmerkungen:} Der Text im Dokumentenspeicher bleibt erhalten. Nach Abschluss erscheint wieder die vorherige Textansicht.
+
+\subsection*{Ausgewählte Verzeichniseinträge anzeigen}
+Mit dem DOS-Befehl CBM d können Sie eine Auswahl anzeigen oder bei einem Doppellaufwerk das Verzeichnis von Laufwerk 1 abrufen. \befehl{\$0:doc*} zeigt alle Dateien an, deren Namen mit doc beginnen. Für Laufwerk 1 verwenden Sie \befehl{\$1:doc*}.
+
+\section{Text aus dem Dokument löschen}
+\originalseite{58}
+\textbf{Zweck:} Einen Textabschnitt markieren und löschen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{DEL}
+
+\textbf{Ablauf:} Setzen Sie den Cursor an den Anfang des zu löschenden Textes. Drücken Sie CBM und DEL, markieren Sie den Text und drücken Sie RETURN.
+
+\textbf{Anmerkungen:} Der gesamte markierte Text wird gelöscht. Markieren Sie mit CRSR, mit CLR den Rest der Seite, mit F1 weitere Seiten und mit F3 einen ganzen Bildschirm. Nehmen Sie die Markierung mit CRSR oder HOME zurück, mit F2 die einer Seite und mit F4 die eines Bildschirms. Wird der Cursor hinter die ursprüngliche Startposition zurückbewegt, wird der Befehl abgebrochen.
+
+\section{Text in das Dokument einfügen}
+\originalseite{59}
+\textbf{Zweck:} Neuen Text in ein vorhandenes Dokument einfügen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{INST}
+
+\textbf{Ablauf:} Setzen Sie den Cursor an die Einfügeposition. Drücken Sie CBM und INST. Schreiben Sie den neuen Text und beenden Sie das Einfügen mit STOP.
+
+\textbf{Anmerkungen:} Eine Leerzeile trennt den eingefügten Text vom ursprünglichen Text. Es gibt keine besondere Begrenzung der einzufügenden Textmenge. Der Cursor kann nicht aus der gerade geschriebenen Zeile bewegt werden. Mit STOP wird der nachfolgende Text automatisch herangerückt und die Leerzeile entfernt. Zum Schreiben am Seitenende ist kein besonderer Befehl nötig.
+
+\section{Verbleibenden Dokumentenspeicher anzeigen}
+\originalseite{59–60}
+\textbf{Zweck:} Den noch verfügbaren Platz im Dokumentenspeicher anzeigen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{Leertaste}
+
+\textbf{Ablauf:} Drücken Sie CBM und die Leertaste.
+
+\textbf{Anmerkungen:} Für den Text stehen 34.000 Zeichen im Dokumentenspeicher zur Verfügung. Jedes eingegebene Zeichen belegt einen Speicherplatz. Ist der Speicher erschöpft, erscheint die Meldung \befehl{Insufficient Memory}. Bei sehr großen Dokumenten empfiehlt es sich, den Text auf zwei oder mehr VIZAWRITE-Dokumente zu verteilen. Die globale Druckfunktion erlaubt es, mehrere Dokumente wie ein einziges großes Dokument zu drucken.
+
+\section{Nächste oder vorherige Seite}
+\originalseite{60}
+\textbf{Zweck:} Den Cursor an den Anfang der nächsten oder vorherigen Seite bewegen.
+
+\textbf{Befehl:} \taste{F1} oder \taste{F2}
+
+\textbf{Ablauf:} F1 bewegt den Cursor an den Anfang der nächsten Seite, F2 an den Anfang der vorherigen Seite.
+
+\textbf{Anmerkungen:} F2 auf der ersten Seite führt zur Notizseite. F1 auf der Notizseite führt zurück zur ersten Seite. F2 auf der Kopfzeilenseite führt zur letzten Seite des Dokuments.
+
+\section{Nächster oder vorheriger Bildschirm}
+\originalseite{61}
+\textbf{Zweck:} Den Cursor zum nächsten oder vorherigen Textbildschirm bewegen.
+
+\textbf{Befehl:} \taste{F3} oder \taste{F4}
+
+\textbf{Ablauf:} F3 bewegt einen Bildschirm vorwärts, F4 einen Bildschirm zurück.
+
+\textbf{Anmerkungen:} Die Befehle arbeiten über Seitenendezeichen hinweg und erleichtern das Durchsehen des Dokuments.
+
+\section{Kopf- und Fußzeilenseiten (Header/Footer)}
+\originalseite{61–62}
+\textbf{Zweck:} Kopf- und Fußzeilen ermöglichen, die automatisch am oberen und unteren Rand aller Dokumentseiten gedruckt werden.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{g}, dann \taste{h} oder \taste{f}
+
+\textbf{Ablauf:} Verwenden Sie den Befehl zum Aufrufen einer Seite (CBM g), anschließend h für die Kopfzeilenseite oder f für die Fußzeilenseite.
+
+\textbf{Anmerkungen:} Diese Seiten sind in jedem Dokument vorhanden. Bei einem neuen Dokument enthalten Kopf- und Fußzeilenseite jeweils eine Zeile. Diese kann gelöscht werden, sodass nur das Seitenendezeichen übrig bleibt. Die Kopfzeilenseite wird normalerweise nicht gedruckt; die Fußzeilenseite wird stets gedruckt, sofern sie nicht leer ist (nur Seitenendezeichen). Eine Druckoption ermöglicht das Drucken der Kopfzeile; siehe Kapitel 8.
+
+Auf diesen Seiten kann beliebiger Text stehen. Die aktuelle Dokumentseite wird unmittelbar nach der Kopfzeile gedruckt; nach dem Drucken der Fußzeile erfolgt der Wechsel zur nächsten Seite.
+
+\subsection*{Seitennummer drucken}
+Die aktuelle Druckseitennummer lässt sich durch Eingabe des Seitennummernzeichens (CTRL und anschließend \#) auf Kopf-, Fuß- oder Dokumentseiten einfügen und drucken. Siehe auch Abschnitt 6.14.
+
+\section{Notizseite (Work Page)}
+\originalseite{62–63}
+\textbf{Zweck:} Eine Notizseite bereitstellen, vor allem zum Speichern von Namen, Adressen oder ähnlichen Angaben, die beim Drucken in das Hauptdokument übernommen werden.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{g}, dann \taste{w}
+
+\textbf{Ablauf:} Rufen Sie den Befehl zum Aufrufen einer Seite auf, geben Sie w als Seitennummer ein und drücken Sie RETURN.
+
+\textbf{Anmerkungen:} Die Anzahl der Zeilen auf der Notizseite ist nicht besonders begrenzt; die Notizseite selbst kann jedoch nicht gedruckt werden. Jedem Textabschnitt, der in das Hauptdokument übernommen werden soll, muss ein MERGE-Zeichen vorangestellt werden. Ein DON'T MERGE-Zeichen trennt die Informationsgruppen; siehe Kapitel 9. Das genaue Verhalten beim Überspringen einzelner Informationen ist noch praktisch zu prüfen. Weitere Einzelheiten finden Sie in Kapitel 9 (Mail Merge).
+
+\section{Zwischen Kassette und Diskette umschalten}
+\originalseite{63}
+\textbf{Zweck:} Dokumente unter Verwendung von Kassette oder Diskette speichern, bearbeiten oder zusammenführen.
+
+\textbf{Befehl:} \taste{CBM} danach \taste{x}
+
+\textbf{Ablauf:} Rufen Sie CBM x auf, antworten Sie mit c für Kassette oder d für Diskette und drücken Sie RETURN.

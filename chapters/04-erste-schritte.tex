@@ -1,0 +1,55 @@
+\chapter{Erste Schritte}
+\originalseite{20–21}
+Dieser Abschnitt erklärt, wie Sie das Programm starten und anschließend einige Textabsätze ausdrucken. Sie benötigen einen CBM 64, einen Fernseher oder Monitor, ein Diskettenlaufwerk bzw. Kassettengerät und einen Drucker. Die Geräte müssen angeschlossen und eingeschaltet sein. (Wenn Sie VIZAWRITE als ROM-Modul besitzen, können Sie die nächsten beiden Absätze überspringen.)
+
+Nehmen Sie die VIZAWRITE-Diskette aus ihrer Schutzhülle, ohne ihre Oberfläche mit den Fingern zu berühren. Schieben Sie die Diskette vollständig in das Laufwerk und schließen Sie die Laufwerksklappe. Geben Sie nun Folgendes ein:
+\begin{verbatim}
+LOAD "VIZAW*",8,1
+\end{verbatim}
+Drücken Sie anschließend die Taste \taste{RETURN}.
+
+VIZAWRITE 64 überträgt das Programm von der Diskette in den Computerspeicher. Währenddessen erscheint auf dem Bildschirm das Bild einer Diskette. Lassen Sie sich durch die Geräusche des Diskettenlaufwerks und das blinkende rote Licht nicht beirren. Sobald das Programm übertragen wurde, erscheint das Aktivitätsmenü (\befehl{Select Activity}).
+
+% Das Original enthält hier eine getippte zweispaltige Menüübersicht,
+% keinen Screenshot. Die Übersicht wird als Tabelle gesetzt.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+ & \textbf{Select Activity} & \textbf{Aktivitätsmenü} \\
+F1 & \befehl{Edit Old Dokument} & Alte Dokumente bearbeiten \\
+F3 & \befehl{Create New Dokum.} & Neue Dokumente beginnen \\
+F5 & \befehl{Disk Directory} & Diskettenverzeichnis \\
+F7 & \befehl{Disk Commands} & Diskettenbefehle \\
+F8 & \befehl{End of Session} & Sitzung beenden \\
+ & \befehl{Press Funktion Key} & Funktionstaste drücken \\
+\end{tabular}
+\end{center}
+
+\originalseite{22}
+Wenn Sie mit dem Textverarbeitungsprogramm einen neuen Text schreiben möchten, drücken Sie die Funktionstaste \taste{F3}. Das Programm fragt nach dem Namen des Dokuments. Verwenden Sie einen Namen, den Sie noch nicht benutzt haben, denn auf einer Diskette können sich nicht zwei Dokumente mit demselben Namen befinden.
+
+Geben Sie \befehl{letter} ein und drücken Sie \taste{RETURN}. Sie befinden sich nun im normalen Arbeitszustand des Textverarbeitungsprogramms und bearbeiten ein Dokument namens \befehl{letter}. Beachten Sie den Namen oben auf dem Bildschirm. Achten Sie auch auf den Cursor, das blinkende Quadrat, unter dem ein schwacher Punkt zu erkennen ist. Dieser Punkt stellt ein Leerzeichen dar. Drücken Sie nun einige Male die Leertaste. Sie sehen weitere Punkte. Betrachten Sie den übrigen Bildschirm: Ein eingegebenes Leerzeichen wird als Punkt dargestellt. Drücken Sie jetzt \taste{RETURN}.
+
+Schreiben Sie folgende Zeile ab:
+\begin{verbatim}
+It is with great pleasure that I
+\end{verbatim}
+Falls Sie nach \befehl{that I} kein Leerzeichen eingegeben haben, holen Sie dies nach. Sie werden feststellen, dass Ihre Zeile vom Bildschirm verschwunden ist. Dieser Vorgang heißt horizontales Scrollen (\befehl{side scrolling}) und ermöglicht es Ihnen, eine Zeile zu schreiben, die breiter als der Bildschirm ist. Fahren Sie nun fort:
+\begin{verbatim}
+enclose a copy of our latest
+\end{verbatim}
+Geben Sie nach \befehl{latest} ein Leerzeichen ein. Schauen Sie oben auf den Bildschirm: Sie befinden sich in Spalte 66, und der rechte Rand ist in der Formatierungszeile auf Spalte 74 eingestellt. Schreiben Sie nun das Wort \befehl{catalogue}, jedoch ohne das abschließende \befehl{e}. Legen Sie den Finger auf die Taste \taste{E} und beobachten Sie den Bildschirm, während Sie das \befehl{e} eingeben.
+
+\originalseite{23}
+Sie befinden sich nun am Anfang der nächsten Zeile. Beachten Sie, dass das Wort \befehl{catalogue} über den rechten Rand hinausreichte und automatisch in die nächste Zeile verschoben wurde. Dieser Vorgang heißt automatischer Wortumbruch (\befehl{word wrap}). Nicht alle Textverarbeitungsprogramme verfügen über diese Funktion.
+
+Erinnern Sie sich nun an das horizontale Scrollen. Dieses lässt sich mit einem besonderen Breitenbefehl ändern. Drücken Sie die Commodore-Taste (die Taste mit dem Commodore-Logo ganz links in der untersten Tastenreihe), lassen Sie sie wieder los und drücken Sie anschließend die Taste \taste{W}.
+
+Sie haben das Programm damit angewiesen, den rechten Rand auf Spalte 38 zu verschieben. Nun können Sie den gesamten Text in seiner Breite auf dem Bildschirm sehen, und das horizontale Scrollen hört auf. Bevor Sie jedoch mit dem Drucken beginnen, müssen Sie den Breitenbefehl erneut ausführen, um den rechten Rand zurückzustellen.
+
+Schreiben Sie inzwischen weiter, bis der Bildschirm mit Text gefüllt ist. Beachten Sie nun, dass Text vom Bildschirm verschwindet. Man sagt, der Text scrollt aus dem Bildschirm heraus, das heißt, er macht Platz für neuen Text. Der Text bleibt im Speicher erhalten und geht nicht verloren.
+
+Führen Sie nun den Breitenbefehl aus (\taste{CBM} gefolgt von \taste{W}). Der rechte Rand befindet sich wieder in Spalte 74. Geben Sie anschließend den Druckbefehl ein, indem Sie die Taste \taste{CBM} und danach \taste{P} drücken. Auf dem Bildschirm erscheinen die Druckoptionen. Wenn Sie einen VIC-Drucker verwenden, können Sie fortfahren, indem Sie \taste{F1} drücken. Andernfalls lesen Sie Abschnitt 8.1.
+
+\begin{hinweis}
+Wichtig für neue Benutzer von Commodore-64-Diskettenlaufwerken: Neue Disketten müssen formatiert werden, bevor Sie Dokumente darauf speichern können. Lesen Sie Abschnitt 7.2, „Formatieren neuer Disketten“.
+\end{hinweis}

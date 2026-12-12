@@ -1,0 +1,44 @@
+\chapter*{Erweiterungen (Enhancements)}
+\addcontentsline{toc}{chapter}{Erweiterungen (Enhancements)}
+\originalseite{90–92}
+Das englischsprachige Dokument \befehl{enhancements} befindet sich auf der Diskette, nicht jedoch auf dem Modul. Für Modulbesitzer werden die Informationen hier wiedergegeben.
+\section*{1. Zeilenabstand}
+Der Zeilenabstand kann an jeder Stelle des Dokuments geändert werden, indem Sie eine Zahl von 1 bis 9 in Spalte 2 einer Formatierungszeile setzen. Für doppelten Zeilenabstand geben Sie 2 ein, für einfachen 1.
+
+Soll das gesamte Dokument doppelten Zeilenabstand haben, ändern Sie die Druckoption AUTO L/FEED auf einen Großbuchstaben (Y oder N).
+\section*{2. Angabe von ASCII-Codes}
+Spezielle Druckercodes können einfacher angegeben werden. Beispielsweise entspricht der Doppeldruck (Double Strike) bei einem Epson-Drucker der Sequenz ESC G, also 27 und 71. Nun können Sie neben einer Zahl auch einen Buchstaben verwenden.
+\begin{verbatim}
+0=G    1=H    2=71    3=72
+\end{verbatim}
+Wenn Sie G verwenden, wird ESC (27) an den Drucker gesendet. Geben Sie eine Zahl an, wird diese an den Drucker gesendet.
+\begin{hinweis}Die Beschreibung des Buchstabencodes ist im Original mehrdeutig: Ob zusätzlich zu ESC der Buchstabencode gesendet wird, muss praktisch überprüft werden.\end{hinweis}
+\section*{3. Dezimaltabulator}
+Eine Zahlenspalte kann nun auch am Dezimalkomma statt wie bisher nur am Dezimalpunkt ausgerichtet werden.
+\section*{4. Druckertypen}
+Der Druckertyp x kann für Schreibmaschinen mit Schnittstelle verwendet werden, die bei französischen und deutschen Akzenten keinen Rückschritt (Backspace) ausführen können. Ansonsten entspricht er dem ASCII-Typ a.
+\section*{5. Verwendung von Kassette und Diskette}
+Verwenden Sie den Befehl CBM x, wenn ein neues Dokument auf Kassette übertragen werden soll. Dieser Befehl ist nur einmal vor dem SAVE-Befehl erforderlich. Bei der Bearbeitung eines vorhandenen Kassettendokuments ist er NICHT erforderlich; dies geschieht automatisch.
+\section*{6. Wechsel zwischen Kassette und Diskette}
+\textbf{Befehl:} \taste{CBM} \taste{x}
+
+Dieser Befehl wurde in der Modul- und Diskettenversion erweitert. Anwender können nun die Gerätenummern von Diskettenlaufwerk und Drucker ändern. Bei Doppellaufwerken kann ein bestimmtes Laufwerk gewählt werden.
+
+\begin{tabular}{@{}lp{.78\linewidth}@{}}
+\textbf{Eingabe} & \textbf{Bedeutung}\\\hline
+c & Kassette verwenden.\\
+d & Diskettenlaufwerk mit Gerätenummer 8 (Standardlaufwerk).\\
+d1 & Laufwerk 1, Gerätenummer 8.\\
+d2 & Laufwerk 0, Gerätenummer 9.\\
+d3 & Laufwerk 1, Gerätenummer 9.\\
+p & Drucker Nummer 4 (Standard-CBM-Drucker).\\
+P & Drucker Nummer 5 bei Verwendung eines CBM-Farbdruckers.\\
+r & Zur Standardeinstellung zurückkehren: Laufwerk 0 mit Gerätenummer 8 und Drucker Nummer 4.\\
+\end{tabular}
+\section*{7. Verwendung von Kassette und Diskette}
+Für Anwender, die sowohl Kassette als auch Diskettenlaufwerk verwenden und Informationen von Kassette auf Diskette übertragen möchten, sind folgende Hinweise wichtig:
+
+Beim Laden eines vorhandenen Dokuments aus dem Aktivitätsmenü (Select Activity) prüft VIZAWRITE, ob sich eine Diskette im Laufwerk befindet. Falls nicht, erscheint \befehl{PRESS PLAY ON TAPE} auf dem Bildschirm. Sobald ein Dokument von Kassette oder Diskette geladen wurde, kann es mit dem Befehl CBM x auf das jeweils andere Medium übertragen werden. Anschließend speichern Sie Ihr Dokument mit dem SAVE-Befehl.
+
+\bigskip
+\noindent\textit{Quelle der digitalisierten Vorlage: Archiv von \url{http://retro-commodore.eu}.}

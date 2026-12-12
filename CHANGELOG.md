@@ -1,0 +1,10 @@
+# Änderungsprotokoll
+
+## 0.9.1 – 2026-12-12
+
+- Querverweise A2/A3 präzisiert, Schnittstellenangabe als ungeprüft markiert.
+- Aktivitätsmenü vereinheitlicht, Diskettenhandhabung präzisiert.
+- Druck- und Serienbriefbegriffe überarbeitet; Seitennummernzeichen # korrigiert.
+- Kapitel 10 in 10.1 und 10.2 gegliedert.
+- Hexwerte ergänzt; GLOBAL NAME 50–66 als unbestätigte Hypothese dokumentiert.
+- Originalabbildungen unverändert; Praxistests und vollständiger Satzabgleich offen.

@@ -1,0 +1,118 @@
+\chapter{Dokumente drucken}
+\originalseite{64–65}
+\textbf{Zweck:} Die Gestaltung des Dokuments festlegen.
+
+\textbf{Befehl:} \taste{CBM} \taste{p}
+
+\textbf{Ablauf:} Drücken Sie die Commodore-Taste und anschließend p. Die Druckoptionen (Print Options) erscheinen auf dem Bildschirm. Die bisherigen Einstellungen werden angezeigt und können geändert werden.
+
+\textbf{Anmerkungen:} Auf den folgenden Seiten werden die einzelnen Optionen und ihre Verwendung erläutert.
+
+\begin{tcolorbox}[colback=c64pale,colframe=c64blue,title=Print Options]
+\begin{verbatim}
+Printer type:v
+
+Form Feed:n         Auto L/Feed:y
+Paper Length:66     Single Sheet:n
+Start Column: 1     Header:n
+Pitch Setting:1     Lines/Inch: 6
+Justification:n     Global/Fill:
+File:
+Start Page: 1       End Page:999
+
+        -Press F1 To Print-
+\end{verbatim}
+\end{tcolorbox}
+\originalseite{66}
+Benutzen Sie die Cursortasten, um von einer Option zur nächsten zu gelangen, oder drücken Sie RETURN, um zur nächsten Option nach unten zu wechseln. Zum Ändern einer Option überschreiben Sie die unterstrichenen Werte. Bei einigen Optionen können Sie auch INST und DEL verwenden.
+
+Um ohne Ausdruck zum Dokument zurückzukehren, drücken Sie STOP. Geänderte Druckoptionen können mit dem normalen Save-Befehl zusammen mit dem Dokument gespeichert werden.
+
+\section{Druckertyp (Printer type)}
+Jeder unterstützte Druckertyp besitzt ein eigenes Kennzeichen. Voreingestellt ist der VIC 1525/1526 mit dem Kleinbuchstaben v. Weitere Drucker sind:
+
+\begin{tabular}{ll}
+\befehl{v} & VIC 1525/1526, CBM und Seikosha GP 100/VC\\
+\befehl{e} & Epson MX/RX/FX80-Serie\\
+\befehl{q} & Qume/Diablo\\
+\befehl{s} & NEC Spinwriter\\
+\befehl{t} & Triumph Adler TRD 170S\\
+\befehl{f} & Ricoh Flowriter\\
+\befehl{a} & ASCII-Drucker
+\end{tabular}
+
+\originalseite{67}
+Bei Eingabe eines Kleinbuchstabens erfolgt die Druckausgabe auf dem CBM 64 so, als wäre VIZAWRITE ein gewöhnliches BASIC-Programm. Wenn Ihr Drucker unter BASIC funktioniert, sollte er auch mit VIZAWRITE funktionieren. Verwenden Sie hierfür Kleinbuchstaben.
+
+Ein Drucker mit paralleler Centronics-Schnittstelle kann an den Userport des CBM angeschlossen werden (siehe Abschnitt 2.4 und Anhang). Für Drucker am Userport verwenden Sie einen Großbuchstaben, beispielsweise E für Epson.
+
+Wenn Sie keinen CBM-Drucker oder einen der anderen genannten Drucker besitzen, wählen Sie ASCII, etwa für Brother, Juki oder andere Drucker.
+
+\section{Seitenvorschub (Form Feed)}
+Ein Seitenvorschub ermöglicht es den meisten Druckern, das Papier bis zum Anfang des nächsten Blattes weiterzutransportieren. CBM-Drucker besitzen laut Originalhandbuch diese Möglichkeit nicht.
+
+Wenn Ihr Drucker den Seitenvorschub unterstützt, können Sie diese Option nutzen. Beachten Sie, dass dabei unter Umständen Papier verschwendet wird. Bei y wird am Ende jeder Seite mit einem Seitenendzeichen ein entsprechendes Signal gesendet. Bei n erfolgt der Vorschub zur nächsten Seite zeilenweise. Manche Drucker sind mit Seitenvorschub schneller als mit Zeilenvorschub, sodass Sie mit y etwas Zeit sparen können.
+
+\originalseite{68}
+\section{Automatischer Zeilenvorschub (Auto L/Feed)}
+Viele Drucker verfügen über einen automatischen Zeilenvorschub. Häufig lässt sich diese Funktion über einen Schalter, normalerweise im Drucker, ein- und ausschalten.
+
+Wenn Ihr Drucker diese Funktion besitzt, geben Sie y ein, andernfalls n. Für doppelten Zeilenabstand geben Sie n ein, wenn zuvor y eingestellt war, beziehungsweise N, wenn zuvor n eingestellt war.
+
+\section{Papierlänge (Paper Length)}
+Geben Sie die Anzahl der Zeilen ein, die auf Ihrem Papier gedruckt werden können. Für A4-Papier (etwa 297 mm) nennt das Original bei sechs Zeilen je Zoll (etwa 2,5 cm) 66 Zeilen pro Seite. Dies ist der voreingestellte Wert von VIZAWRITE. Es ist sehr wichtig, den für Ihr Papier richtigen Wert einzustellen.
+
+\begin{hinweis}Die 66 Zeilen sind die Angabe des Originals; rechnerisch entsprechen 297 mm bei sechs Zeilen pro Zoll rund 70 Zeilen ohne Berücksichtigung von Rändern.\end{hinweis}
+
+\section{Einzelblatt (Single Sheet)}
+Je nach Arbeit können Sie Einzelblätter oder Endlospapier verwenden. Einzelblätter müssen von Hand eingelegt werden. Mit dieser Option bestimmen Sie, ob der Druck fortlaufend erfolgt oder bei jeder Seite zum Einlegen eines neuen Blattes anhält. Geben Sie n für Endlospapier ein. Bei y hält VIZAWRITE am Anfang jeder Seite an.
+
+\section{Startspalte (Start Column)}
+Diese Zahl legt eine bestimmte Spalte am Drucker fest. Sie entspricht dem linken Druckerrand und erlaubt es, den linken Textrand an einer beliebigen Position festzulegen.
+
+\originalseite{69}
+\section{Kopfzeile (Header)}
+Ein Dokument kann automatische Kopfzeilen aus dem Text der Kopfzeilenseite enthalten. Mit y wählen Sie automatische Kopfzeilen, mit n verzichten Sie auf den Text der Kopfzeilenseite.
+
+\section{Zeichendichte (Pitch Setting)}
+Pitch bezeichnet die Anzahl der Zeichen pro Zoll. Sie können zwischen drei Werten wählen. Zu den Druckern mit diesen Möglichkeiten gehören Qume/Diablo, NEC Spinwriter und Triumph. Geben Sie 1 für 10, 2 für 12 oder 3 für 15 Zeichen pro Zoll ein.
+
+Bei Epson-Druckern wählen Sie mit 1 normalen Druck, mit 2 Fettdruck (Emphasized Mode) und mit 3 komprimierten Druck.
+
+\section{Zeilen pro Zoll (Lines/Inch)}
+Mit dieser Option lässt sich die Zeilendichte ändern, außer bei VIC-Druckern. Möglich sind 6, 8 oder 12 Zeilen pro Zoll.
+
+\section{Blocksatz (Justification)}
+Normalerweise wird der Text am linken Rand ausgerichtet. Er kann zusätzlich am rechten Rand ausgerichtet werden. Verwenden Sie y für Blocksatz und n, wenn Sie keinen Blocksatz wünschen. Das Originalhandbuch von VIZAWRITE ist nicht im Blocksatz gesetzt.
+
+\originalseite{70}
+\section{Global/Fill}
+Diese Option dient zwei unterschiedlichen Zwecken: dem gemeinsamen Ausdruck mehrerer Dokumente (GLOBAL) oder dem Einfügen von Informationen aus der Notizseite oder anderen Quellen (FILL).
+
+\subsection*{Gemeinsamer Ausdruck mehrerer Dokumente}
+Sie können mehrere Dokumente verketten und wie ein einziges Dokument ausdrucken. Geben Sie in allen zu druckenden Dokumenten außer dem letzten g ein. Die Option File muss den Namen des nächsten Dokuments in der Reihe enthalten. Während des gemeinsamen Ausdrucks wird jedes Dokument von Diskette in den Dokumentenspeicher geladen und anschließend gedruckt.
+
+\begin{hinweis}Wurde das erste Dokument geändert, wird es automatisch auf Diskette gespeichert, bevor das nächste Dokument geladen wird.\end{hinweis}
+
+\subsection*{Ausfüllen eines Dokuments für Serienbriefe}
+Geben Sie f in Global/Fill ein, wenn Informationen aus der Notizseite eingefügt werden sollen. Mit v werden Informationen aus einem VIZAWRITE-Dokument auf Diskette übernommen. Mit s können Informationen aus einer sequenziellen Diskettendatei (SEQ) übernommen werden.
+
+Bei diesen Optionen wird das Hauptdokument jeweils angepasst, bis alle Informationen aus der anderen Quelle verarbeitet sind. Einzelheiten finden Sie in Kapitel 9.
+
+\originalseite{71}
+\section{Datei (File)}
+Diese Option wird zusammen mit Global/Fill verwendet. Enthält Global/Fill ein g, muss File den Namen des nächsten zu druckenden Dokuments enthalten. Beim letzten Dokument der Reihe bleibt Global/Fill leer. Bei Serienbriefen aus einem VIZAWRITE-Dokument auf Diskette oder einer sequenziellen Datei muss File den Namen der betreffenden Datei enthalten.
+
+\section{Erste Seite (Start Page)}
+Geben Sie die Nummer der ersten zu druckenden Seite ein. Bei Serienbriefen bezeichnet sie die erste Informationsgruppe, die aus der Notizseite in das Hauptdokument übernommen werden soll. Eine Gruppe umfasst alle Informationen zwischen zwei DON'T-MERGE-Zeichen. Siehe Kapitel 9.
+
+\section{Letzte Seite (End Page)}
+Geben Sie die Nummer der letzten zu druckenden Seite ein. Bei Serienbriefen bezeichnet sie die letzte Informationsgruppe, die aus der Notizseite in das Hauptdokument übernommen werden soll. Eine Gruppe umfasst alle Informationen zwischen zwei DON'T-MERGE-Zeichen.
+
+\originalseite{72}
+\section{Drucken}
+Nachdem Sie alle Optionen eingestellt haben, drücken Sie F1, um das Dokument zu drucken. Während des Druckens sehen Sie die entsprechenden Zeilen auf dem Bildschirm. Bei VIC- und Epson-Druckern erscheint dort genau die Information, die gerade gedruckt wird. Bei Druckern mit großem Pufferspeicher eilt die Bildschirmdarstellung dem Ausdruck voraus, weil bereits ein Teil des Textes an den Drucker übertragen wurde.
+
+Halten Sie STOP gedrückt, um den Druck anzuhalten und später fortzusetzen. Sie können die aktuelle Seite erneut beginnen oder den Druck abbrechen. Eine Bildschirmmeldung erläutert die dafür zu verwendenden Tasten.
+
+Nach Abschluss des Druckens erscheint die letzte Seite auf dem Bildschirm. Wenn Sie eine Fußzeilenseite verwendet haben, wird diese angezeigt.

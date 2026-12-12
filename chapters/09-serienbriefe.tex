@@ -1,0 +1,49 @@
+\chapter{Serienbriefe (Mail Merge)}
+\originalseite{73–74}
+Ein Serienbrief ist wahrscheinlich eine der häufigsten umfangreichen Aufgaben eines Textverarbeitungsprogramms. Dabei werden Briefe oder Etiketten mit Namen und Adressen oder anderen Informationen zusammengeführt. VIZAWRITE kann so eingerichtet werden, dass dasselbe Dokument mit unterschiedlichen Namen und Adressen gedruckt wird.
+
+Wie geschieht das? Bestimmen Sie zunächst, welche Teile des Briefes variable Informationen enthalten sollen. Schreiben Sie den Brief anschließend wie gewohnt, setzen Sie jedoch an jede Stelle mit variablen Informationen ein MERGE-Formatierungszeichen (CTRL, danach m).
+
+Ihr Brief sieht dann folgendermaßen aus:
+
+\originalbild{serienbrief.png}{Serienbriefvorlage mit originalen Formatierungszeichen}{74}
+
+\textbf{Übersetzung des Briefes:} Sehr geehrte(r) [Name],
+
+anbei erhalten Sie ein Exemplar unseres neuesten Katalogs, der viele neue Produkte enthält, die für Sie von Interesse sein könnten.
+
+Mit freundlichen Grüßen
+
+Marketingleiter
+
+Das Dokument kann nun an jeder Stelle, an der ein MERGE-Zeichen steht, mit Informationen ergänzt werden. Als Nächstes benötigen wir die einzufügenden Informationen.
+
+\originalseite{75}
+Die Informationen können sich auf der Notizseite befinden. Verwenden Sie dazu den Befehl zum Wechseln der Seite: \taste{CBM} \taste{g} \taste{w} \taste{RETURN}. Jeder Information muss ein MERGE-Zeichen vorangestellt werden. Die Notizseite kann beispielsweise so aussehen:
+
+\originalbild{serienbrief-daten.png}{Originalbeispiel eines Kundendatensatzes}{75}
+
+Die Angaben der übrigen Kunden können Sie auf dieselbe Weise eingeben. Nach jedem Kunden muss ein DON'T-MERGE-Zeichen (CTRL, danach d) stehen, im obigen Beispiel nach Hr. Hansen. Dadurch können Sie einzelne Kunden von dieser Aussendung ausschließen. Die Notizseite enthält nun Informationen, die Sie jedes Mal verwenden können, wenn Sie Briefe an Ihre Kunden senden möchten.
+
+Verwenden Sie den Druckbefehl \taste{CBM} \taste{p} und geben Sie f bei Global/Fill ein. Stellen Sie Start Page auf 1 und End Page auf 999, damit alle Kunden berücksichtigt werden. Drücken Sie F1, um die Briefe zu drucken.
+
+Wenn Sie nur Briefe für einen bestimmten Bereich von Kunden drucken möchten, verwenden Sie Start Page und End Page zur Festlegung der Gruppennummern. Eine Gruppe umfasst alle Informationen zwischen den DON'T-MERGE-Zeichen. Auf der Notizseite ist somit der erste Kunde Gruppe 1, der zweite Gruppe 2 und so weiter.
+
+Sie können auch Single Sheet auf y stellen und die Angaben vor dem Druck jedes Briefes auf dem Bildschirm ansehen. Wichtig: Header muss auf n stehen. Mit CLR können Sie zur nächsten Seite wechseln, ohne zu drucken. Wenn der gewünschte Kundenname angezeigt wird, drücken Sie die Leertaste, um den Druck zu beginnen. Mit HOME kann eine zusammengeführte Seite nicht erneut begonnen werden.
+
+\originalseite{76}
+Probieren Sie das oben beschriebene Verfahren mit den Dokumenten auf der VIZAWRITE-Diskette aus.
+
+\section{Alternative Datenquellen}
+Die bisherigen Erläuterungen beschrieben die Übernahme von Informationen aus der Notizseite. Für Benutzer eines Diskettenlaufwerks stehen weitere Möglichkeiten zur Verfügung: Informationen aus einem anderen VIZAWRITE-Dokument oder aus einer sequenziellen BASIC-Datei (SEQ).
+
+\section{Informationen aus einem VIZAWRITE-Dokument übernehmen}
+Legen Sie zunächst die Reihenfolge der Seiten fest, aus denen die Informationen übernommen werden sollen. Tragen Sie den Dokumentnamen in die Druckoption File und v in Global/Fill ein.
+
+Wenn Sie ein VIZAWRITE-Dokument mit den einzufügenden Informationen erstellen, setzen Sie MERGE-Zeichen vor die betreffenden Informationen. Statt DON'T-MERGE-Zeichen zu verwenden, können Sie jede Informationsgruppe auf einer eigenen Seite unterbringen. Dadurch lassen sich die Gruppen leichter wiederfinden.
+
+\section{Informationen aus einer sequenziellen BASIC-Datei übernehmen}
+Die zweite Datenquelle ist eine sequenzielle Datei (SEQ). Sie stellt eine Schnittstelle zu anderen Programmen wie Datenbanksystemen und Kalkulationsprogrammen dar. Sie können eine solche Datei auch mit einem BASIC-Programm erzeugen.
+
+\originalseite{77}
+Um Informationen aus einer sequenziellen BASIC-Datei zu übernehmen, tragen Sie den Dateinamen in die Druckoption File und s in Global/Fill ein. VIZAWRITE interpretiert dann jedes Wagenrücklaufzeichen (Carriage Return) in der sequenziellen Datei als MERGE-Zeichen.
