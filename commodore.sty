@@ -1,0 +1,22 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{commodore}[2026/12/12 Commodore-inspired manual]
+\RequirePackage{fontspec}
+\setmainfont{Latin Modern Sans}
+\setmonofont{Latin Modern Mono}
+\RequirePackage[margin=25mm]{geometry}
+\RequirePackage{xcolor,graphicx,tcolorbox,scrlayer-scrpage}
+\definecolor{c64blue}{HTML}{393B83}
+\definecolor{c64light}{HTML}{B4B8ED}
+\definecolor{c64pale}{HTML}{F1F2FA}
+\RequirePackage[colorlinks=true,linkcolor=c64blue,urlcolor=c64blue]{hyperref}
+\setkomafont{disposition}{\sffamily\bfseries\color{c64blue}}
+\clearpairofpagestyles
+\ihead{\small\color{c64blue} VIZAWRITE 64 / BENUTZERHANDBUCH}
+\ofoot*{\small VIZAWRITE 64 · \pagemark}
+\pagestyle{scrheadings}
+\newcommand{\originalseite}[1]{\par\noindent{\small\sffamily\color{c64blue} ORIGINALSEITEN #1}\par}
+\newcommand{\taste}[1]{\tcbox[on line,colback=c64pale,colframe=c64blue,boxsep=1pt,left=3pt,right=3pt,top=1pt,bottom=1pt,arc=1pt]{\ttfamily #1}}
+\newcommand{\befehl}[1]{\texttt{#1}}
+\newtcolorbox{hinweis}{colback=c64pale,colframe=c64blue,title=Hinweis}
+\newcommand{\originalbild}[3]{\begin{figure}[htbp]\centering\includegraphics[width=.9\linewidth]{images/original/#1}\caption{#2 (Originalseite #3)}\end{figure}}
+\newcommand{\rainbowstrip}{\par\noindent\hbox to \linewidth{\color[HTML]{E34442}\rule{.2\linewidth}{3mm}\color[HTML]{ED8B36}\rule{.2\linewidth}{3mm}\color[HTML]{E9CE48}\rule{.2\linewidth}{3mm}\color[HTML]{65A75A}\rule{.2\linewidth}{3mm}\color[HTML]{6D9CD6}\rule{.2\linewidth}{3mm}}\par}
