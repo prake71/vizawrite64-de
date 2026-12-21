@@ -7,11 +7,14 @@ Nehmen Sie die VIZAWRITE-Diskette aus ihrer Schutzhülle, ohne ihre Oberfläche 
 LOAD "VIZAW*",8,1
 \end{verbatim}
 Drücken Sie anschließend die Taste \taste{RETURN}.
+\screenshot{Screenshot_2026-12-13_16-22-19.png}{Ladebefehl in BASIC (C64-Modus des MEGA65)}
 
 VIZAWRITE 64 überträgt das Programm von der Diskette in den Computerspeicher. Währenddessen erscheint auf dem Bildschirm das Bild einer Diskette. Lassen Sie sich durch die Geräusche des Diskettenlaufwerks und das blinkende rote Licht nicht beirren. Sobald das Programm übertragen wurde, erscheint das Aktivitätsmenü (\befehl{Select Activity}).
+\screenshot{Screenshot_2026-12-13_16-22-30.png}{VIZAWRITE 64 wird geladen.}
 
 % Das Original enthält hier eine getippte zweispaltige Menüübersicht,
 % keinen Screenshot. Die Übersicht wird als Tabelle gesetzt.
+\screenshot{Screenshot_2026-12-13_16-12-24.png}{Aktivitätsmenü nach dem Programmstart}
 \begin{center}
 \begin{tabular}{@{}lll@{}}
  & \textbf{Select Activity} & \textbf{Aktivitätsmenü} \\
@@ -42,13 +45,16 @@ Geben Sie nach \befehl{latest} ein Leerzeichen ein. Schauen Sie oben auf den Bil
 \originalseite{23}
 Sie befinden sich nun am Anfang der nächsten Zeile. Beachten Sie, dass das Wort \befehl{catalogue} über den rechten Rand hinausreichte und automatisch in die nächste Zeile verschoben wurde. Dieser Vorgang heißt automatischer Wortumbruch (\befehl{word wrap}). Nicht alle Textverarbeitungsprogramme verfügen über diese Funktion.
 
+\screenshot{Screenshot_2026-12-13_18-09-18.png}{Automatischer Wortumbruch: catalogue steht in der nächsten Zeile.}
 Erinnern Sie sich nun an das horizontale Scrollen. Dieses lässt sich mit einem besonderen Breitenbefehl ändern. Drücken Sie die Commodore-Taste (die Taste mit dem Commodore-Logo ganz links in der untersten Tastenreihe), lassen Sie sie wieder los und drücken Sie anschließend die Taste \taste{W}.
 
+\screenshot{Screenshot_2026-12-13_18-11-53.png}{Text nach dem Wechsel auf eine Breite von 38 Spalten}
 Sie haben das Programm damit angewiesen, den rechten Rand auf Spalte 38 zu verschieben. Nun können Sie den gesamten Text in seiner Breite auf dem Bildschirm sehen, und das horizontale Scrollen hört auf. Bevor Sie jedoch mit dem Drucken beginnen, müssen Sie den Breitenbefehl erneut ausführen, um den rechten Rand zurückzustellen.
 
 Schreiben Sie inzwischen weiter, bis der Bildschirm mit Text gefüllt ist. Beachten Sie nun, dass Text vom Bildschirm verschwindet. Man sagt, der Text scrollt aus dem Bildschirm heraus, das heißt, er macht Platz für neuen Text. Der Text bleibt im Speicher erhalten und geht nicht verloren.
 
 Führen Sie nun den Breitenbefehl aus (\taste{CBM} gefolgt von \taste{W}). Der rechte Rand befindet sich wieder in Spalte 74. Geben Sie anschließend den Druckbefehl ein, indem Sie die Taste \taste{CBM} und danach \taste{P} drücken. Auf dem Bildschirm erscheinen die Druckoptionen. Wenn Sie einen VIC-Drucker verwenden, können Sie fortfahren, indem Sie \taste{F1} drücken. Andernfalls lesen Sie Abschnitt 8.1.
+\screenshot{Screenshot_2026-12-13_18-15-17.png}{Druckoptionen nach Aufruf des Druckbefehls}
 
 \begin{hinweis}
 Wichtig für neue Benutzer von Commodore-64-Diskettenlaufwerken: Neue Disketten müssen formatiert werden, bevor Sie Dokumente darauf speichern können. Lesen Sie Abschnitt 7.2, „Formatieren neuer Disketten“.

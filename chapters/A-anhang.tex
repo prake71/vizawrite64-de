@@ -1,6 +1,6 @@
 \chapter*{Anhang}
 \addcontentsline{toc}{chapter}{Anhang}
-\section*{A1. Mitgelieferte Dokumente (Diskette, nicht Modul)}
+\section*{A1. Mitgelieferte Dokumente (Diskette, nicht Modul)}\addcontentsline{toc}{section}{A1. Mitgelieferte Dokumente (Diskette, nicht Modul)}
 \addcontentsline{toc}{section}{A1. Mitgelieferte Dokumente}
 \originalseite{84–85}
 Folgende Dokumente werden mitgeliefert: Hilfedokument, Beispieldokument, Serienbriefe und Serienetiketten.
@@ -16,7 +16,7 @@ Das Serienetikettendokument zeigt, wie Etiketten mit Namen und Adressen von der 
 Es wird empfohlen, jedes Dokument von der Systemdiskette zu bearbeiten und auf einer anderen Diskette zu speichern. Bewahren Sie die Systemdiskette an einem trockenen, vor Magnetfeldern geschützten Ort auf.
 
 Das letzte Dokument heißt \befehl{enhancements}. Es enthält Einzelheiten zu Änderungen seit der Erstellung dieses Handbuchs. Drucken Sie es aus und bewahren Sie es zusammen mit Ihrem VIZAWRITE-Handbuch auf. Die übrigen Dateien, etwa \befehl{vws} und \befehl{vwr}, sind Bestandteile von VIZAWRITE und müssen nicht weiter beachtet werden.
-\section*{A2. Zusätzliche Kopie der VIZAWRITE-Diskette (nicht Modul)}
+\section*{A2. Zusätzliche Kopie der VIZAWRITE-Diskette (nicht Modul)}\addcontentsline{toc}{section}{A2. Zusätzliche Kopie der VIZAWRITE-Diskette (nicht Modul)}
 \addcontentsline{toc}{section}{A2. Zusätzliche Diskettenkopie}
 \originalseite{85–86}
 Anwender können eine zusätzliche Kopie von VIZAWRITE für 150 Kronen einschließlich Mehrwertsteuer oder 9 britische Pfund erwerben. Geben Sie Namen, Adresse und Diskettennummer an und senden Sie diese an:
@@ -28,23 +28,23 @@ Oder direkt an VIZA SOFTWARE in England:
 Chatham House\\ 14 New Road\\ Chatham ME4 4QR, Kent\\ England
 
 \begin{hinweis}Historische Preise und Anschriften aus dem Original; keine Aussage über heutige Verfügbarkeit.\end{hinweis}
-\section*{A3. Centronics-Drucker aus BASIC betreiben}
+\section*{A3. Centronics-Drucker aus BASIC betreiben}\addcontentsline{toc}{section}{A3. Centronics-Drucker aus BASIC betreiben}
 \addcontentsline{toc}{section}{A3. Centronics-Drucker aus BASIC}
 \originalseite{86}
 Wenn Sie einen Drucker mit parallelem Centronics-Protokoll besitzen, können Sie ihn auch außerhalb von VIZAWRITE verwenden. Laden und starten Sie dazu das mitgelieferte Programm \befehl{C64-Parallel PRG}. Anschließend kann der Commodore 64 mit dem Drucker verwendet werden. RUN/STOP und RESTORE löschen das Programm.
 
 Normale BASIC-Programme können wie im BASIC-Programmierhandbuch beschrieben geschrieben werden, wobei der Drucker als Gerät Nummer 4 angesprochen wird.
-\section*{A4. VIZAWRITE-64-Dokumentdateiformat}
+\section*{A4. VIZAWRITE-64-Dokumentdateiformat}\addcontentsline{toc}{section}{A4. VIZAWRITE-64-Dokumentdateiformat}
 \addcontentsline{toc}{section}{A4. Dokumentdateiformat}
 \originalseite{86–89}
 Diese Informationen richten sich an Anwender, die VIZAWRITE-Dokumentdateien aus BASIC- oder Maschinenspracheprogrammen lesen oder schreiben möchten. Kenntnisse der Commodore-Systeme und ihrer Programmierung werden vorausgesetzt.
 
 Eine Dokumentdatei wird auf Diskette als Programmdatei (PRG) gespeichert. Die ersten 200 Bytes (Zeichen) enthalten den Dokumentheader. Dieser ist wie folgt aufgebaut:
 
-\begin{tabular}{@{}llp{.49\linewidth}@{}}
+\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{.49\linewidth}@{}}
 \textbf{Byte} & \textbf{Name} & \textbf{Beschreibung}\\\hline
 0–3 & OURID & Kennung eines VIZAWRITE-Dokuments, normalerweise \texttt{\$56,\$FF,\$56,\$57}.\\
-4–5 & BYTES & Gesamtzahl der Zeichen ohne Header-Steuerinformationen, Lo/Hi-Format.\\
+4–5 & BYTES & Gesamtzahl der Zeichen ohne Header-\allowbreak Steuerinformationen, Lo/Hi-Format.\\
 6–7 & PAGES & Gesamtzahl der Seiten einschließlich Kopf-, Fuß- und Notizseite.\\
 8–14 & RESERVED & Reserviert.\\
 15–31 & NAME & Vollständiger Dokumentname in CBM-ASCII, abgeschlossen durch \texttt{\$60}.\\
@@ -53,7 +53,7 @@ Eine Dokumentdatei wird auf Diskette als Programmdatei (PRG) gespeichert. Die er
 35 & FORM FEED & Seitenvorschub möglich.\\
 \end{tabular}
 
-\begin{tabular}{@{}llp{.49\linewidth}@{}}
+\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{.49\linewidth}@{}}
 \textbf{Byte} & \textbf{Name} & \textbf{Beschreibung}\\\hline
 36 & AUTO L/FEED & Automatischer Zeilenvorschub.\\
 37–38 & FORM LENGTH & Papierlänge in Zeilen.\\

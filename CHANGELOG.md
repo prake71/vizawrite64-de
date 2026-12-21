@@ -1,5 +1,21 @@
 # Änderungsprotokoll
 
+## 0.9.3 – 2026-12-21
+
+- Elf eigene Bildschirmaufnahmen in Kapitel 4–6 eingebunden, ohne Zuschnitt oder Veränderung der PNG-Dateien.
+- Neue Abbildungen für Tabulatoren und Dezimaltabulatoren; historische Dateien bleiben erhalten.
+- Einheitliches LaTeX-Makro für Screenshots; ZIP-Archive in .gitignore aufgenommen.
+- Weitere Praxistests und vollständiger Satzabgleich offen.
+
+## 0.9.2 – 2026-12-12
+
+- Titelseite und Farbstreifen ausgerichtet; Zeilenumbrüche verbessert.
+- Latin Modern Mono mit explizitem Fettschnitt aus TeX Live.
+- Inhaltsverzeichnis um Anhang A und Erweiterungen ergänzt.
+- Header-Tabelle linksbündig; Meldungsabschnitt als eigene Überschrift.
+- LuaLaTeX-Build ohne Overfull-, Underfull- oder Font-Warnungen.
+- Abbildungen unverändert; Praxistests und vollständiger Satzabgleich offen.
+
 ## 0.9.1 – 2026-12-12
 
 - Querverweise A2/A3 präzisiert, Schnittstellenangabe als ungeprüft markiert.

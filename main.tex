@@ -2,10 +2,114 @@
 \documentclass[11pt,a4paper,oneside,parskip=half]{scrreprt}
 \usepackage[ngerman]{babel}
 \usepackage{commodore}
+\usepackage{tikz}
+
+% Pfeil nach rechts
+\newcommand{\vwArrow}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=1ex]{%
+    \fill (0,0.65) -- (1,0.65) -- (1,1.4)
+      -- (2,0.5) -- (1,-0.4) -- (1,0.35)
+      -- (0,0.35) -- cycle;}}
+
+% Dreieck nach rechts
+\newcommand{\vwRight}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=1ex]{%
+    \fill (0,0) -- (1.2,0.8) -- (0,1.6)
+      -- cycle;}}
+
+% Dreieck nach oben
+\newcommand{\vwUp}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=1ex]{%
+    \fill (0,0) -- (1.2,1.4) -- (2.4,0)
+      -- cycle;}}
+
+% Raute
+\newcommand{\vwDiamond}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=1ex]{%
+    \fill (0,0.8) -- (0.8,1.6) -- (1.6,0.8)
+      -- (0.8,0) -- cycle;}}
+
+% Sanduhr
+\newcommand{\vwHourglass}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=1ex]{%
+    \fill (0,0) -- (1.4,0) -- (0.9,0.8)
+      -- (1.4,1.6) -- (0,1.6) -- (0.5,0.8)
+      -- cycle;}}
+
+% Gleichheitszeichen
+\newcommand{\vwEqual}{\textbf{=}}
+
+% Pfeil nach unten
+\newcommand{\vwArrowDown}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=1ex]{%
+    \fill (0.4,1.6) -- (0.8,1.6)
+      -- (0.8,0.9) -- (1.2,0.9)
+      -- (0.6,0) -- (0,0.9)
+      -- (0.4,0.9) -- cycle;}}
+
+% Pfeil nach oben
+\newcommand{\vwArrowUp}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=1ex]{%
+    \fill (0.4,0) -- (0.8,0)
+      -- (0.8,0.7) -- (1.2,0.7)
+      -- (0.6,1.6) -- (0,0.7)
+      -- (0.4,0.7) -- cycle;}}
+
+% Doppelkreuz
+\newcommand{\vwHash}{\textbf{\#}}
+
+\newcommand{\vwSquare}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=1ex]{%
+    \fill[rounded corners=0.4ex]
+      (0,0) rectangle (1.6,1.6);}}
+
+% Senkrechter Doppelpfeil
+\newcommand{\vwDoubleArrow}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=0.8ex]{%
+    \fill (0.6,2) -- (1.2,1.35)
+      -- (0.85,1.35) -- (0.85,0.65)
+      -- (1.2,0.65) -- (0.6,0)
+      -- (0,0.65) -- (0.35,0.65)
+      -- (0.35,1.35) -- (0,1.35)
+      -- cycle;}}
+
+% Blitz
+\newcommand{\vwLightning}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=0.8ex]{%
+    \fill (0.45,2) -- (0.9,2)
+      -- (0.6,1.25) -- (1.2,1.25)
+      -- (0.5,0) -- (0.15,0)
+      -- (0.45,0.95) -- (0,0.95)
+      -- cycle;}}
+
+\newcommand{\vwCBM}{%
+  \tikz[baseline=-0.1ex,x=1ex,y=1ex]{%
+    % Commodore-C
+    \begin{scope}
+      \clip (0,0) rectangle (1.1,1.6);
+      \fill[even odd rule]
+        (0.8,0.8) circle (0.8)
+        (0.8,0.8) circle (0.45);
+    \end{scope}
+    % Oberer Chickenlip
+    \fill (1.25,1.15) -- (1.85,1.15)
+      -- (1.55,0.85) -- (1.25,0.85)
+      -- cycle;
+    % Unterer Chickenlip
+    \fill (1.25,0.45) -- (1.85,0.45)
+      -- (1.55,0.75) -- (1.25,0.75)
+      -- cycle;}}
+
 \begin{document}
 \begin{titlepage}
+\setlength{\leftskip}{0pt}
+\setlength{\rightskip}{0pt}
+\setlength{\parfillskip}{0pt plus 1fil}
+\setlength{\parindent}{0pt}
+
+
 \thispagestyle{empty}
-\noindent\colorbox{c64blue}{\parbox{\dimexpr\textwidth-2\fboxsep\relax}{\color{white}\vspace{8mm}\sffamily\small COMMODORE 64 / ANWENDUNGSSOFTWARE\par\vspace{24mm}\Huge\bfseries VIZAWRITE 64\par\Large\mdseries Benutzerhandbuch\par\vspace{5mm}\normalsize Professionelle Textverarbeitung für den Commodore 64\par\vspace{24mm}}}
+\noindent\makebox[\dimexpr\linewidth-1em\relax][l]{\colorbox{c64blue}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{white}\vspace{8mm}\sffamily\small COMMODORE 64 / ANWENDUNGSSOFTWARE\par\vspace{24mm}\Huge\bfseries VIZAWRITE 64\par\Large\mdseries Benutzerhandbuch\par\vspace{5mm}\normalsize Professionelle Textverarbeitung für den Commodore 64\par\vspace{24mm}}}}\par
 \rainbowstrip
 \vfill
 {\sffamily\bfseries Deutsche Übersetzung · Original © 1983}\par
@@ -14,7 +118,7 @@ VIZA Software Limited · Dänische Ausgabe: ANSAR Software\par
 {\large\bfseries Peter Rake (Rakinator)}\par
 Übersetzung, technische Redaktion und Neugestaltung\par
 In Zusammenarbeit mit ChatGPT (OpenAI)\par
-Dezember 2026 · Arbeitsfassung 0.9.1
+Dezember 2026 · Arbeitsfassung 0.9.3
 \end{titlepage}
 \input{chapters/00-rechte}
 \tableofcontents

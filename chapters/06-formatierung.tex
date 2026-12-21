@@ -17,15 +17,16 @@ Beim Schreiben von Texten (und einigen Befehlen) dient die Tastatur wie bei eine
 \paragraph{STOP} Dient normalerweise zum Abbrechen eines Befehls. Beim Schreiben von Text wird STOP ignoriert. Sowohl STOP als auch F7 können einen Einfügebefehl beenden.
 \paragraph{Funktionstasten} Die vier orangefarbenen Tasten rechts auf der Tastatur werden wegen ihrer einfachen Bedienung häufig in VIZAWRITE 64 verwendet. Bei der Dokumentbearbeitung haben sie folgende Funktionen. Eine ausführliche Erklärung folgt im Kapitel über Befehle. Während eines Befehls können die Funktionstasten andere Aufgaben übernehmen. In diesem Fall werden Sie stets darauf hingewiesen.
 \begin{description}
-\item[F1] Nächste Seite
-\item[F2] Vorherige Seite
-\item[F3] Nächster Bildschirmausschnitt
-\item[F4] Vorheriger Bildschirmausschnitt
-\item[F5] Cursor zur nächsten Tabulatorposition oder zum Zeilenende bewegen
-\item[F6] Cursor zum gegenüberliegenden Ende der Zeile bewegen
-\item[F7] Text einfügen; erneut drücken, um das Einfügen zu beenden
-\item[F8] Text markieren (unterstreichen) und aus dem Dokument löschen
+\item[\taste{F1}] Nächste Seite
+\item[\taste{F2}] Vorherige Seite
+\item[\taste{F3}] Nächster Bildschirmausschnitt
+\item[\taste{F4}] Vorheriger Bildschirmausschnitt
+\item[\taste{F5}] Cursor zur nächsten Tabulatorposition oder zum Zeilenende bewegen
+\item[\taste{F6}] Cursor zum gegenüberliegenden Ende der Zeile bewegen
+\item[\taste{F7}] Text einfügen; erneut drücken, um das Einfügen zu beenden
+\item[\taste{F8}] Text markieren (unterstreichen) und aus dem Dokument löschen
 \end{description}
+
 \section{Formatieren des Textes}
 Wie bereits erwähnt, formatiert VIZAWRITE 64 den Text während der Eingabe. Dazu benötigt das Programm Angaben über die Position des linken und rechten Randes sowie gegebenenfalls der Tabulatoren.
 
@@ -57,12 +58,15 @@ Wenn die Formatierungszeile zwei oder mehr Tabulatorzeichen enthält, geben Sie 
 \begin{quote}
 Abschnitt a) \qquad\qquad Dieser Absatz wurde nach Abschnitt a und zwei Einrückungszeichen eingerückt.
 \end{quote}
+
+\screenshot{Screenshot_2026-12-17_10-50-35.png}{Beispiel für eingerückte Absätze im Editor}
 \section{Dezimaltabulator}
 Das Tabulatorzeichen CTRL, dann \befehl{t}, muss vor jedem der unten gezeigten Textteile eingegeben werden. Die Textverarbeitung platziert den Text in den Spalten, die den Tabulatorpositionen der Formatierungszeile entsprechen.
-\originalbild{tabulator.png}{Beispiel für Tabulatoren}{35}
-
+%\originalbild{tabulator.png}{Beispiel für Tabulatoren}{35}
+\screenshot{Screenshot_2026-12-20_22-18-17.png}{Text und Zahlen an Tabulatorpositionen ausrichten}
 Das Tabulatorzeichen CTRL, dann \befehl{.}, muss vor jeder der nachfolgend gezeigten Zahlen eingegeben werden. In der Formatierungszeile wird dieses Zeichen für jede Spalte gesetzt, in der Zahlen erscheinen sollen. Die Zahlen werden dann an ihren Dezimalpunkten ausgerichtet.
-\originalbild{dezimal.png}{Beispiel für Dezimaltabulatoren}{35}
+%\originalbild{dezimal.png}{Beispiel für Dezimaltabulatoren}{35}
+\screenshot{Screenshot_2026-12-20_22-21-21.png}{Zahlen an ihren Dezimalpunkten ausrichten}
 \section{Text zentrieren}
 Eine einzelne Textzeile kann durch das Zentrierzeichen CTRL, dann \befehl{c}, vor dem Text mittig auf der Seite angeordnet werden. Zentrierte Zeilen enden mit RETURN. Werden die Ränder später geändert, verschiebt sich der zentrierte Text automatisch.
 \section{Eine neue Seite beginnen}
@@ -78,7 +82,7 @@ Bei kleinen Änderungen genügt es, den Cursor zum ursprünglichen Text zu beweg
 
 Im Allgemeinen können Sie vorhandenen Text überschreiben, sollten dabei jedoch nicht über den Rand hinausgehen. Beim Überschreiten einer vorhandenen Zeile wird das gewünschte Ergebnis nicht erreicht (außer am Seitenende). Der nächste Abschnitt zeigt, wie ganze Absätze eingefügt oder vorhandene Zeilen erweitert werden.
 \section{Text auf einer vorhandenen Seite einfügen}
-Soll ein größerer Block vorhandenen Textes geändert werden, verwenden Sie den Einfügebefehl. Er schafft Platz für neuen Text. Schreiben Sie wie gewohnt, bewegen Sie den Cursor jedoch nicht aus der aktuellen Zeile heraus. Beenden Sie das Einfügen mit STOP. Der Text unterhalb der Einfügezeile rückt sofort nach oben und schließt den freien Platz.
+Soll ein größerer Block vorhandenen Textes geändert werden, verwenden Sie den Einfügebefehl. Er schafft Platz für neuen Text. Schreiben Sie wie gewohnt, bewegen Sie den Cursor jedoch nicht aus der aktuellen Zeile heraus. Beenden Sie das Einfügen mit \taste{STOP}. Der Text unterhalb der Einfügezeile rückt sofort nach oben und schließt den freien Platz.
 
 Der Befehl kann auf zwei Arten aufgerufen werden: mit CBM gefolgt von INST oder mit der Funktionstaste F7. Eine ausführliche Erklärung finden Sie in Kapitel 7.
 \section{Text am Seitenende hinzufügen}
@@ -88,24 +92,25 @@ Jede Seite endet mit einem Seitenendesymbol. Um zwei aufeinanderfolgende Seiten 
 \section{Formatierungszeichen eingeben}
 Dieser Abschnitt zeigt die Formatierungszeichen und ihre Eingabe. Alle Formatierungszeichen erscheinen als speziell definierte Grafikzeichen, die ausschließlich in VIZAWRITE verwendet werden. Zur Eingabe sind zwei aufeinanderfolgende Tastendrücke erforderlich. Drücken Sie zuerst CTRL und lassen Sie die Taste los. In der unteren Bildschirmecke erscheint ein weißes Quadrat. Es zeigt an, dass nun ein normales Zeichen eingegeben werden soll, das ein Formatierungszeichen repräsentiert. Durch Drücken einer der folgenden Tasten wird das entsprechende Zeichen an der Cursorposition eingefügt.
 \begin{description}
-\item[i] Absatz einrücken
-\item[t] Tabulatorposition
-\item[.] Dezimaltabulatorposition (siehe Abschnitt 6.5)
-\item[c] Zeile zentrieren
-\item[p] Seitenende
+\item[i] Absatz einrücken \hfill \vwArrow
+\item[t] Tabulatorposition \hfill \vwRight
+\item[.] Dezimaltabulatorposition (siehe Abschnitt 6.5) \hfill \vwUp 
+\item[c] Zeile zentrieren \hfill \vwDiamond
+\item[p] Seitenende \hfill \vwHourglass
 \end{description}
-\originalbild{formatzeichen.png}{Originale Formatierungszeichen}{38}
+%\originalbild{formatzeichen.png}{Originale Formatierungszeichen}{38}
+\screenshot{Screenshot_2026-12-20_22-32-04.png}{Formatierungszeichen im VIZAWRITE-Editor}
 \section{Druckformatierungszeichen}
-Die zuvor genannten Zeichen steuern das Bildschirm- und Druckformat. Weitere Formatierungszeichen steuern das Druckformat des Dokuments. Sie werden ebenso eingegeben: zuerst CTRL, dann das Zeichen.
+Die zuvor genannten Zeichen steuern das Bildschirm- und Druckformat. Weitere Formatierungszeichen steuern das Druckformat des Dokuments. Sie werden ebenso eingeben: Zuerst CTRL, dann das Zeichen.
 \begin{description}
-\item[u] Unterstreichung beginnen und beenden
-\item[s] Tiefstellung (Subscript)
-\item[$\uparrow$ (Aufwärtspfeiltaste)] Hochstellung (Superscript)
-\item[e] Fettdruck beginnen und beenden
-\item[\#] Seitennummer einsetzen
+\item[u] Unterstreichung beginnen und beenden \hfill  \vwEqual
+\item[s] Tiefstellung (Subscript) \hfill \vwArrowDown
+\item[$\uparrow$ (Aufwärtspfeiltaste)] Hochstellung (Superscript) \hfill \vwArrowUp
+\item[e] Fettdruck beginnen und beenden \hfill \vwSquare
+\item[\#] Seitennummer einsetzen \hfill \vwHash
 \item[0 bis 9] ASCII-Code senden
 \end{description}
-\originalbild{druckzeichen.png}{Originale Druckformatierungszeichen}{39}
+%\originalbild{druckzeichen.png}{Originale Druckformatierungszeichen}{39}
 \begin{hinweis}
 Wenn Unterstreichung oder Fettdruck über mehrere Zeilen reichen soll, muss jede Zeile mit einem entsprechenden Zeichen beginnen und enden.
 \end{hinweis}
@@ -126,10 +131,10 @@ Um kursiv zu drucken, geben Sie CTRL 0 und anschließend CTRL 1 ein. Am Ende des
 \section{Formatierungszeichen für Serienbriefe}
 Diese Zeichen werden verwendet, wenn Namen und Adressen von der Arbeitsseite (Work Page) oder aus einem anderen VIZAWRITE-Dokument in ein Hauptdokument übernommen werden sollen.
 \begin{description}
-\item[m] Serienbriefzeichen (Merge)
-\item[d] Serienbrief-Trennzeichen (Don’t Merge)
+\item[m] Serienbriefzeichen (Merge) \hfill \vwDoubleArrow
+\item[d] Serienbrief-Trennzeichen (Don’t Merge) \hfill \vwLightning
 \end{description}
-\originalbild{serienzeichen.png}{Originale Serienbriefzeichen}{41}
+%\originalbild{serienzeichen.png}{Originale Serienbriefzeichen}{41}
 Ein Serienbriefzeichen (Merge) wird im Hauptdokument dort eingegeben, wo beim Ausdruck Informationen von der Arbeitsseite eingefügt werden sollen.
 
 Auf der Arbeitsseite wird vor jeder Information, die in das Hauptdokument übernommen werden soll, ein Serienbriefzeichen (Merge) eingegeben. Auch in einem externen VIZAWRITE-Dokument muss vor jeder zu übernehmenden Information ein solches Zeichen stehen.
