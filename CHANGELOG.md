@@ -1,5 +1,13 @@
 # Änderungsprotokoll
 
+## 0.9.4 – 2026-12-23
+
+- Menütexte mit den englischen Bildschirmaufnahmen abgeglichen.
+- Drei vorhandene Screenshots zur Dokumenterstellung und zum Druckmenü ergänzt.
+- Doppelte Anhangseinträge im Inhaltsverzeichnis beseitigt und Abschnittsverweise präzisiert.
+- Begriff Notizseite vereinheitlicht und redaktionelle Fehler korrigiert.
+- Praxistests, vollständiger Originalabgleich und abschließender Build noch offen.
+
 ## 0.9.3 – 2026-12-21
 
 - Elf eigene Bildschirmaufnahmen in Kapitel 4–6 eingebunden, ohne Zuschnitt oder Veränderung der PNG-Dateien.
