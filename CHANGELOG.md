@@ -1,5 +1,16 @@
 # Änderungsprotokoll
 
+## 1.0 – 2026-12-23
+
+- Erste abgeschlossene deutsche Ausgabe des VIZAWRITE-64-Handbuchs.
+- Vollständige Bearbeitung der Kapitel und Anhänge.
+- Historische Bildschirmabbildungen durch authentische
+  Screenshots vom C64 ersetzt.
+- Inhaltsverzeichnis, Seitenumbrüche und Tabellen optimiert.
+- Einheitliches Layout im Commodore-Stil.
+- Ergänzende technische Informationen zum Dokumentdateiformat.
+- Bekannter offener Prüfpunkt: Serienbriefdruck über die C64-Print-Bridge.
+
 ## 0.9.4 – 2026-12-23
 
 - Menütexte mit den englischen Bildschirmaufnahmen abgeglichen.

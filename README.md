@@ -1,6 +1,8 @@
 # VIZAWRITE 64 – Deutsche Übersetzung
 
-Arbeitsfassung 0.9.4: Kapitel 1–10, Anhänge, Erweiterungen und historische Rechtshinweise. Inhaltlicher Detailabgleich noch offen. Die Vorlage ist die dänische Ausgabe von ANSAR Software.
+**Version 1.0:** Deutsche Bearbeitung des VIZAWRITE-64-Handbuchs
+mit den Kapiteln 1–10, Anhängen, Erweiterungen und historischen
+Rechtshinweisen. Grundlage ist die dänische Ausgabe von ANSAR Software.
 
 ## Linux Mint
 
@@ -13,4 +15,6 @@ Ergebnis: `main.pdf`. Mit `make clean` werden Build-Dateien entfernt.
 
 Historische Originalabbildungen liegen in `images/original/`; sie werden nicht nachgezeichnet. Einbindung: `\originalbild{datei.png}{Deutsche Bildunterschrift}{Originalseitenzahl}`. Eigene Screenshots liegen unverändert in `images/` und werden mit `\screenshot{datei.png}{Bildunterschrift}` eingebunden. Kapitel 1 enthält keine Abbildungen. Tastaturbefehle mit `\taste{F1}`, Befehle mit `\befehl{LOAD}` setzen. Keine Schriftdateien werden mitgeliefert.
 
-Die Übersetzung ist eine private Arbeitsfassung; Rechte am Original bleiben unberührt.
+Die Übersetzung ist eine private, inoffizielle deutsche Ausgabe;
+Rechte am Original bleiben unberührt.
+
