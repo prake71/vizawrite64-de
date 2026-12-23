@@ -4,18 +4,22 @@
 \setmainfont{Latin Modern Sans}
 \setmonofont{Latin Modern Mono}[BoldFont=lmmonolt10-bold.otf,BoldItalicFont=lmmonolt10-boldoblique.otf]
 \RequirePackage[margin=25mm]{geometry}
-\RequirePackage{array,xcolor,graphicx,tcolorbox,scrlayer-scrpage}
+\RequirePackage{array,longtable,xcolor,graphicx,tcolorbox,scrlayer-scrpage}
 \setlength{\emergencystretch}{2em}
 \definecolor{c64blue}{HTML}{393B83}
 \definecolor{c64light}{HTML}{B4B8ED}
 \definecolor{c64pale}{HTML}{F1F2FA}
 \RequirePackage[colorlinks=true,linkcolor=c64blue,urlcolor=c64blue]{hyperref}
 \setkomafont{disposition}{\sffamily\bfseries\color{c64blue}}
+% Kompakter Satz ohne Änderung von Schriftgröße oder Seitenrändern.
+\RedeclareSectionCommand[beforeskip=0pt,afterskip=1.5\baselineskip,tocbeforeskip=.6em]{chapter}
+\RedeclareSectionCommands[beforeskip=-2.5ex plus -.5ex minus -.2ex,afterskip=1.1ex plus .2ex]{section,subsection}
+
 \clearpairofpagestyles
 \ihead{\small\color{c64blue} VIZAWRITE 64 / BENUTZERHANDBUCH}
 \ofoot*{\small VIZAWRITE 64 · \pagemark}
 \pagestyle{scrheadings}
-\newcommand{\originalseite}[1]{\par\noindent{\small\sffamily\color{c64blue} ORIGINALSEITEN #1}\par}
+\newcommand{\originalseite}[1]{\par\noindent{\small\sffamily\color{c64blue} ORIGINALSEITEN #1}\par\nobreak}
 \newcommand{\taste}[1]{\tcbox[on line,colback=c64pale,colframe=c64blue,boxsep=1pt,left=3pt,right=3pt,top=1pt,bottom=1pt,arc=1pt]{\ttfamily #1}}
 \newcommand{\befehl}[1]{\texttt{#1}}
 \newtcolorbox{hinweis}{colback=c64pale,colframe=c64blue,title=Hinweis}
@@ -23,14 +27,14 @@
 \newcommand{\rainbowstrip}{\par\noindent\makebox[\dimexpr\linewidth-1em\relax][l]{\color[HTML]{E34442}\rule{\dimexpr\linewidth/5\relax}{3mm}\color[HTML]{ED8B36}\rule{\dimexpr\linewidth/5\relax}{3mm}\color[HTML]{E9CE48}\rule{\dimexpr\linewidth/5\relax}{3mm}\color[HTML]{65A75A}\rule{\dimexpr\linewidth/5\relax}{3mm}\color[HTML]{6D9CD6}\rule{\dimexpr\linewidth/5\relax}{3mm}}\par}
 
 % Eigene Bildschirmaufnahmen: unverändert im Seitenverhältnis, mit fester Textposition.
-\newcommand{\screenshot}[2]{%
+\newcommand{\screenshot}[3][.76]{%
   \par\medskip\begingroup
   \setlength{\parfillskip}{0pt plus 1fil}%
   \noindent%
   \begin{minipage}{\linewidth}
     \centering
-    \includegraphics[width=.76\linewidth]{images/#1}\par
-    \captionof{figure}{#2}%
+    \includegraphics[width=#1\linewidth]{images/#2}\par
+    \captionof{figure}{#3}%
   \end{minipage}%
   \par\endgroup\medskip
 }

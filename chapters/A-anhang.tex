@@ -37,8 +37,11 @@ Diese Informationen richten sich an Anwender, die VIZAWRITE-Dokumentdateien aus 
 
 Eine Dokumentdatei wird auf Diskette als Programmdatei (PRG) gespeichert. Die ersten 200 Bytes (Zeichen) enthalten den Dokumentheader. Dieser ist wie folgt aufgebaut:
 
-\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{.49\linewidth}@{}}
+\begin{longtable}{@{}ll>{\raggedright\arraybackslash}p{.49\linewidth}@{}}
 \textbf{Byte} & \textbf{Name} & \textbf{Beschreibung}\\\hline
+\endfirsthead
+\textbf{Byte} & \textbf{Name} & \textbf{Beschreibung}\\\hline
+\endhead
 0–3 & OURID & Kennung eines VIZAWRITE-Dokuments, normalerweise \texttt{\$56,\$FF,\$56,\$57}.\\
 4–5 & BYTES & Gesamtzahl der Zeichen ohne Header-\allowbreak Steuerinformationen, Lo/Hi-Format.\\
 6–7 & PAGES & Gesamtzahl der Seiten einschließlich Kopf-, Fuß- und Notizseite.\\
@@ -47,10 +50,6 @@ Eine Dokumentdatei wird auf Diskette als Programmdatei (PRG) gespeichert. Die er
 32–33 & PRINTER & Druckermodell gemäß Druckoption.\\
 34 & BAUD RATE & In der C64-Version unbenutzt.\\
 35 & FORM FEED & Seitenvorschub möglich.\\
-\end{tabular}
-
-\begin{tabular}{@{}ll>{\raggedright\arraybackslash}p{.49\linewidth}@{}}
-\textbf{Byte} & \textbf{Name} & \textbf{Beschreibung}\\\hline
 36 & AUTO L/FEED & Automatischer Zeilenvorschub.\\
 37–38 & FORM LENGTH & Papierlänge in Zeilen.\\
 39 & SINGLE & Einzelblatt oder Endlospapier.\\
@@ -66,7 +65,7 @@ Eine Dokumentdatei wird auf Diskette als Programmdatei (PRG) gespeichert. Die er
 68 & BORDER & Rahmenfarbe, wie oben.\\
 69 & BACKGROUND & Hintergrundfarbe, wie oben.\\
 70–199 & RESERVED & Für spätere Verwendung reserviert.\\
-\end{tabular}
+\end{longtable}
 
 \begin{hinweis}Das Original nennt für GLOBAL NAME ausdrücklich 50–56; die Bytes 57–66 sind dort nicht erklärt. Vermutlich ist 50–66 gemeint (17 Bytes einschließlich eines möglichen Abschlussbytes, analog zu NAME). Commodore-DOS erlaubt 16 Zeichen pro Dateiname. Diese Vermutung ist anhand einer echten Dokumentdatei zu prüfen. Bei NAME steht im Original zusätzlich ein offenbar versehentlich wiederholter Satz über das Druckermodell.\end{hinweis}
 
